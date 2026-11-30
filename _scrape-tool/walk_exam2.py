@@ -20,13 +20,24 @@ def walk2(slug, out_prefix):
         page = ctx.new_page()
         page.on('dialog', lambda d: d.accept())
         page.goto(f'{BASE}/practice/{slug}/session?mode=learn', wait_until='domcontentloaded', timeout=60000)
-        # wait for question UI (slow machine: up to 60s)
+        # wait for question UI; site may show the "Chọn cách học" dialog first (new flow 11/2026)
         ok = False
         for _ in range(60):
             page.wait_for_timeout(1000)
             if page.locator('fieldset[data-question-id]').count() and page.locator('#practice-jump-number').count():
                 ok = True
                 break
+            if page.locator('[data-study-options-open]').count():
+                try:
+                    page.locator('[data-study-options-open]').first.click()
+                    page.wait_for_timeout(1500)
+                    subs = page.locator('button[type="submit"]:visible')
+                    for i in range(subs.count()):
+                        if 'Bắt đầu học' in subs.nth(i).inner_text(timeout=2000):
+                            subs.nth(i).click()
+                            break
+                except Exception as e:
+                    print('study-choice click warn:', str(e)[:120])
         if not ok:
             print('FATAL: session UI did not load')
             browser.close()
@@ -36,7 +47,7 @@ def walk2(slug, out_prefix):
             const m = document.querySelector('main');
             const t = m ? m.innerText.match(/(\\d+)\\s*Câu hỏi/) : null;
             return t ? parseInt(t[1]) : 0;
-        }""")
+        }""") or page.locator('fieldset[data-question-id]').count()
         print('total questions:', total)
 
         # iterate ALL positions; inside the loop we skip those already fully captured
@@ -54,7 +65,7 @@ def walk2(slug, out_prefix):
                 const optsBox = el.querySelector('[data-question-options]');
                 const limit = optsBox ? optsBox.getAttribute('data-selection-limit') : '1';
                 const opts = [];
-                el.querySelectorAll('label[data-answer-option]').forEach(lab => {
+                el.querySelectorAll('[data-answer-option]').forEach(lab => {
                     const inp = lab.querySelector('input');
                     const cnt = lab.querySelector('.practice-option-content');
                     const num = lab.querySelector('.practice-option-number');
@@ -108,6 +119,13 @@ def walk2(slug, out_prefix):
                 m = re.match(r'(\d+)\s*/\s*(\d+)', pos or '')
                 if m and int(m.group(1)) == n:
                     return True
+                idx = page.evaluate("""() => {
+                    const fs = [...document.querySelectorAll('fieldset[data-question-id]')]
+                        .find(f => f.getBoundingClientRect().height > 0);
+                    return fs ? parseInt(fs.getAttribute('data-question-index')) : -1;
+                }""")
+                if idx == n - 1:
+                    return True
             return False
 
         for n in todo:
@@ -150,7 +168,7 @@ def walk2(slug, out_prefix):
                 # answer + check
                 try:
                     limit = int(st['limit'] or 1)
-                    labels = fs.locator('label[data-answer-option]')
+                    labels = fs.locator('[data-answer-option]')
                     for k in range(min(limit, labels.count())):
                         try:
                             labels.nth(k).click(timeout=2500)

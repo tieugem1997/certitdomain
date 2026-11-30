@@ -8,3 +8,6 @@ Share với bà con mấy tiệm thuốc đan.txt
 # Tạm
 *.zip
 __pycache__/
+
+# Python venv (tool cào)
+_scrape-tool/.venv/

@@ -35,20 +35,24 @@ Ghi chú:
 
 ## Yêu cầu (site cũ)
 
-- Python 3.12 64-bit + `pip install playwright` (cần Chrome đã cài trên máy, không cần tải browser riêng)
-- Cookie `october_session` của tài khoản đã mua khóa học (lấy từ DevTools → Application → Cookies, **chú ý session hết hạn sau ~1 giờ**)
+- Python 3.12 64-bit (dùng venv `_scrape-tool/.venv`, đã cài playwright; không dùng Python 3.14 — greenlet không build được)
+- Chrome đã cài trên máy (không cần tải browser riêng cho playwright)
+- Cookie `october_session` của tài khoản đã mua khóa học (lấy từ DevTools → Application → Cookies; `pc_ga4` chỉ là analytics, **không phải cookie đăng nhập**)
 
 ## Quy trình cào bộ đề mới
 
-1. Sửa biến `COOKIE` trong `walk_exam2.py` bằng cookie mới.
+1. Sửa biến `COOKIE` trong `walk_exam2.py` bằng cookie mới (nhớ scrub lại trước khi commit).
 2. Chạy: `python walk_exam2.py <slug> <slug>`
-   - Script mở phòng luyện tập, nhảy từng câu qua ô "Đến câu số", chọn đáp án → Kiểm tra → thu đáp án đúng + giải thích.
-   - Có checkpoint `*-capture.json` lưu sau từng câu — bị ngắt giữa chừng cứ chạy lại.
+   - Script mở phòng luyện tập (từ 11/2026 site có dialog "Chọn cách học" → script tự bấm "Bắt đầu học"), nhảy từng câu qua ô "Đến câu số", chọn đáp án → Kiểm tra → thu đáp án đúng + giải thích.
+   - Có checkpoint `*-capture.json` lưu sau từng câu — bị ngắt giữa chừng (kể cả cookie hết hạn) cứ dán cookie mới rồi chạy lại.
    - Tự reset tiến độ trên site khi xong (không làm bẩn tài khoản).
 3. Build bộ đề: `python build_deck.py <slug> "D:/Trong/Skill Learn/Cert/<slug>" "<Tên chứng chỉ>"`
    - Tạo 4 file theo cấu trúc ccar-p: `-raw.json`, `-html.json`, `-qa.json`, `-qa.md`.
-4. Tạo file cho player offline: ghi `window.__PC_DECK_LAST__ = <qa.json>;` thành `<slug>-qa.js` trong cùng thư mục bộ đề.
-5. Thêm entry vào `BUILTIN_DECKS` trong `..\_player\app.js` để hiện trên màn chọn bộ đề.
+4. (Tùy chọn) Sắp xếp lại thứ tự câu hỏi: `python restructure_classify.py "D:/Trong/Skill Learn/Cert/<slug>" <slug>`
+   - Phân nhóm như bộ 🧩 CCAO-F: Chọn 1 đáp án → Chọn nhiều đáp án → Sắp xếp thứ tự (sequence, nếu có — truyền `--sequence-ids id1,id2`), trong mỗi nhóm sắp a-z theo câu hỏi.
+   - Đánh lại `no`, giữ số cũ ở `origNo`; tự ghi cả `-qa.json`, `-qa.js`, `-qa.md` (bước này thay cho bước 5 thủ công bên dưới).
+5. Tạo file cho player offline (nếu không chạy bước 4): ghi `window.__PC_DECK_LAST__ = <qa.json>;` thành `<slug>-qa.js` trong cùng thư mục bộ đề.
+6. Thêm entry vào `BUILTIN_DECKS` trong `..\_player\app.js` để hiện trên màn chọn bộ đề.
 
 ## Ghi chú
 

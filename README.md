@@ -26,11 +26,13 @@ Tiến độ lưu trên trình duyệt (localStorage). Có thể import thêm b�
 | AB-731 | AI Transformation Leader | 100 | T-Study |
 | AI-103 | Azure AI Apps and Agents Developer Associate | 175 | T-Study |
 | CCAO-F | Claude Certified Associate – Foundations | 169 | T-Study |
-| CCAF | Claude Certified Architect – Foundations | 175 | T-Study |
+| CCAF (T-Study) | Claude Certified Architect – Foundations | 175 | T-Study |
+| CCAR-F | Claude Certified Architect – Foundations | 309 | practice-cert |
 | CCAR-P | Claude Certified Architect – Professional | 126 | practice-cert |
 | CCAR-P (T-Study) | Claude Certified Architect – Professional | 166 | T-Study |
 | CCDV-F | Claude Certified Developer – Foundations | 155 | practice-cert |
 | CCDV-F (T-Study) | Claude Certified Developer – Foundations | 110 | T-Study |
+| CCDV-P | Claude Certified Developer – Professional | 141 | practice-cert |
 | DATABRICKS-DEA | Databricks Certified Data Engineer Associate | 528 | practice-cert |
 | DP-800 | Developing AI-Enabled Database Solutions | 141 | T-Study |
 | GH-300 | GitHub Copilot | 116 | T-Study |

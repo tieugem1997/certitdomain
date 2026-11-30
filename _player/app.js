@@ -15,11 +15,25 @@ const BUILTIN_DECKS = [
     src: '../ccdv-f/ccdv-f-qa.js',
   },
   {
+    slug: 'ccdv-p',
+    title: 'CCDV-P — Claude Certified Developer – Professional',
+    emoji: '🤖',
+    count: 141,
+    src: '../ccdv-p/ccdv-p-qa.js',
+  },
+  {
     slug: 'databricks-dea',
     title: 'DATABRICKS-DEA — Databricks Certified Data Engineer Associate',
     emoji: '🧱',
     count: 528,
     src: '../databricks-dea/databricks-dea-qa.js',
+  },
+  {
+    slug: 'ccar-f',
+    title: 'CCAR-F — Claude Certified Architect – Foundations',
+    emoji: '🏛️',
+    count: 309,
+    src: '../ccar-f/ccar-f-qa.js',
   },
   {
     slug: 'ccar-p',
@@ -65,11 +79,11 @@ const BUILTIN_DECKS = [
     src: '../ccao-f/ccao-f-qa.js',
   },
   {
-    slug: 'ccar-f',
-    title: 'CCAF — Claude Certified Architect – Foundations',
+    slug: 'ccar-f-tstudy',
+    title: 'CCAF (T-Study) — Claude Certified Architect – Foundations',
     emoji: '🏛️',
     count: 175,
-    src: '../ccar-f/ccar-f-qa.js',
+    src: '../ccar-f-tstudy/ccar-f-tstudy-qa.js',
   },
   {
     slug: 'ccar-p-tstudy',
