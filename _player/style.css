@@ -190,6 +190,15 @@ button { font-family: inherit; cursor: pointer; }
 .check-bar button.primary:disabled { opacity: .45; cursor: not-allowed; }
 .check-bar .sel-count { color: var(--text-soft); font-size: .88rem; }
 
+.tip-box {
+  margin-top: 20px; padding: 14px 16px; border-radius: var(--radius);
+  background: var(--warn-soft); border: 1px solid var(--warn);
+}
+.tip-box .tip-title { font-weight: 700; margin-bottom: 6px; color: var(--warn); }
+.tip-box .tip-body { font-size: .95rem; color: var(--text); }
+.tip-box .tip-body p { margin: 0 0 10px; }
+.tip-box .tip-body code { background: var(--surface-2); padding: 1px 5px; border-radius: 5px; font-size: .88em; }
+
 .explanation {
   margin-top: 20px; border-top: 1px dashed var(--border); padding-top: 16px;
 }

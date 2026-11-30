@@ -548,6 +548,10 @@ function renderQuestion() {
   }
 
   if (reveal) {
+    if (q.tip) {
+      html += '<div class="tip-box"><div class="tip-title">💡 Mẹo nhớ</div>';
+      html += '<div class="tip-body">' + mdToHtml(q.tip) + '</div></div>';
+    }
     html += '<div class="explanation"><div class="expl-title">📖 Giải thích</div>';
     html += '<div class="expl-body">' + mdToHtml(q.explanation) + '</div>';
     if (q.references && q.references.length) {

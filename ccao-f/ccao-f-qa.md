@@ -3246,6 +3246,8 @@ A researcher is doing straightforward drafting work while several connectors and
 
 **Answer:** C
 
+💡 **Mẹo nhớ:** Việc lặt vặt mà connector/tool không cần → **TẮT tạm thời, bật lại sau** (C). Bẫy: 'xóa vĩnh viễn' (D) hay 'dặn lại mỗi tin nhắn' (A) đều quá tay / quá rườm.
+
 **Nguồn:** from ThinhNH39's data
 
 <details><summary>Explanation</summary>
@@ -3289,6 +3291,8 @@ Choose two
 
 **Answer:** A, E
 
+💡 **Mẹo nhớ:** Use case 'được duyệt' = tổng hợp từ tài liệu **NỘI BỘ ĐÃ DUYỆT** (A feedback khách, E tài liệu đào tạo). Cứ đụng thăng chức (B), y khoa (C), pháp lý (D) → loại ngay.
+
 **Nguồn:** from ThinhNH39's data
 
 <details><summary>Explanation</summary>
@@ -3324,6 +3328,8 @@ Choose two
 
 **Answer:** A, B
 
+💡 **Mẹo nhớ:** Trước khi upload file cho Code Execution: **so policy phân loại dữ liệu** (A) + **gỡ/che trường nhạy cảm** (B). Mọi đáp án 'bỏ qua review vì gấp / vì sandbox' → sai.
+
 **Nguồn:** from ThinhNH39's data
 
 <details><summary>Explanation</summary>
@@ -3354,6 +3360,8 @@ Choose two
 - ✅ **E.** adding a quality check on outputs before they enter the downstream process
 
 **Answer:** C, E
+
+💡 **Mẹo nhớ:** Cải thiện workflow thực chất = **bỏ tài liệu chuẩn vào Project** (C) + **thêm bước kiểm tra chất lượng** (E). Đổi tên, gắn nhãn, sắp tiêu đề chỉ là đẹp vỏ → loại.
 
 **Nguồn:** from ThinhNH39's data
 
@@ -3394,6 +3402,8 @@ Choose two
 
 **Answer:** A, E
 
+💡 **Mẹo nhớ:** Custom instructions cho Project viết lách = yêu cầu CHUNG cho đầu ra: **giọng thương hiệu + tone** (A) + **cấu trúc + độ dài chuẩn** (E). Loại mấy thứ cá nhân/ngoài lề (gu riêng của ai đó, tin nhắn nội bộ).
+
 **Nguồn:** from ThinhNH39's data
 
 <details><summary>Explanation</summary>
@@ -3427,6 +3437,8 @@ Choose two
 
 **Answer:** B, D
 
+💡 **Mẹo nhớ:** Code Execution định kỳ: **chuẩn hóa format ĐẦU VÀO** (D) + **người rà ĐẦU RA theo sanity check** (B). Loại: bỏ human review (E), không document (C), format lung tung (A).
+
 **Nguồn:** from ThinhNH39's data
 
 <details><summary>Explanation</summary>
@@ -3457,6 +3469,8 @@ Choose two
 - ✅ **E.** alignment of the output with the requested format and length constraints
 
 **Answer:** A, E
+
+💡 **Mẹo nhớ:** Chấm bài brief = **Đúng nguồn** (A) + **Đúng yêu cầu format/độ dài** (E). Không chấm theo 'word count ngành' (C) hay 'có đủ mục executive summary' (D).
 
 **Nguồn:** from ThinhNH39's data
 
@@ -3500,6 +3514,8 @@ Choose two
 
 **Answer:** C, E
 
+💡 **Mẹo nhớ:** Bảo trì Memory = **sửa/xóa entry lỗi thời + bổ sung thiếu** (C) + **backup trước khi sửa** (E). Loại mọi đáp án cực đoan: xóa sạch, tắt hẳn, để nguyên không đụng.
+
 **Nguồn:** from ThinhNH39's data
 
 <details><summary>Explanation</summary>
@@ -3537,6 +3553,8 @@ Choose two
 
 **Answer:** D, E
 
+💡 **Mẹo nhớ:** Prompt chuẩn cần **nhiệm vụ rõ ràng** (D) + **ngữ cảnh: đối tượng & mục tiêu** (E). Tone thân thiện, kể chuyện, liệt kê sản phẩm → không phải thành phần bắt buộc.
+
 **Nguồn:** from ThinhNH39's data
 
 <details><summary>Explanation</summary>
@@ -3567,6 +3585,8 @@ Choose two
 - **E.** Decommission any unused legacy connectors that may still be authorized.
 
 **Answer:** B, C
+
+💡 **Mẹo nhớ:** TRƯỚC khi cấp Connector: **IT đã duyệt vendor** (B) + **rõ phân loại dữ liệu & quyền dùng** (C). Migrate/train/decommission là việc SAU → loại. Dạng 'BEFORE' = chọn bước chuẩn bị, không chọn bước thi hành.
 
 **Nguồn:** from ThinhNH39's data
 
@@ -3601,6 +3621,8 @@ Choose two
 
 **Answer:** C, E
 
+💡 **Mẹo nhớ:** Ghép chiến lược–loại việc: **ý tưởng ban đầu → OPEN khám phá** (C); **báo cáo định kỳ theo schema cố định → TEMPLATE cứng** (E). Hai cặp đảo ngược (template cho ý tưởng, open cho pháp lý) là bẫy.
+
 **Nguồn:** from ThinhNH39's data
 
 <details><summary>Explanation</summary>
@@ -3631,6 +3653,8 @@ Choose two
 - ✅ **E.** a lighter, faster model for routine FAQ-style replies under tight latency budgets
 
 **Answer:** C, E
+
+💡 **Mẹo nhớ:** **Model MẠNH cho việc khó nhiều bước** (legal reasoning) (C); **model NHẸ cho việc lặp, cần nhanh** (FAQ) (E). Không chọn vì 'đắt nhất', không gán model nhẹ cho tổng hợp sâu.
 
 **Nguồn:** from ThinhNH39's data
 
@@ -3668,6 +3692,8 @@ Choose two
 - **E.** Sign off on the production rollout plan with the platform and security teams.
 
 **Answer:** A, C
+
+💡 **Mẹo nhớ:** TRƯỚC khi test model: **đặt chuẩn chất lượng/latency/lưu lượng** (A) + **chọn ứng viên theo hồ sơ yêu cầu** (C). Retest version mới, promote, sign-off là việc SAU → loại.
 
 **Nguồn:** from ThinhNH39's data
 
@@ -3708,6 +3734,8 @@ Choose two
 
 **Answer:** B, C
 
+💡 **Mẹo nhớ:** TRƯỚC khi viết tin stakeholder: **xác định nhóm người nhận + họ cần hiểu gì** (B) + **chốt sự kiện chính + giới hạn** (C). Archive/gửi/họp follow-up là việc SAU → loại.
+
 **Nguồn:** from ThinhNH39's data
 
 <details><summary>Explanation</summary>
@@ -3738,6 +3766,8 @@ Choose two
 - **E.** Avoid summarizing so the model retains every original word it has produced.
 
 **Answer:** B, C
+
+💡 **Mẹo nhớ:** Hội thoại dài: **nhắc lại ràng buộc & mục tiêu khi đổi chủ đề** (B) + **tổng kết định kỳ** (C). Loại: mở thread mới cho từng câu, nhảy chủ đề, không tóm tắt.
 
 **Nguồn:** from ThinhNH39's data
 
@@ -3771,6 +3801,8 @@ Choose two
 - ✅ **E.** Open the conversation in Incognito mode, which prevents the conversation from contributing to Memory and avoids persistent retention of the confidential pre-announcement figure across sessions.
 
 **Answer:** B, E
+
+💡 **Mẹo nhớ:** Số liệu MẬT chưa công bố = **Incognito** (E) hoặc **tắt Memory contribution** (B). Không bao giờ chọn 'để mặc định', 'bật Memory để tiện sau này'.
 
 **Nguồn:** from ThinhNH39's data
 
@@ -3809,6 +3841,8 @@ Choose two
 
 **Answer:** B, E
 
+💡 **Mẹo nhớ:** Context window: **ngăn nguồn bằng delimiter** (B) + **đặt tài liệu quan trọng gần đầu/cuối** (E). Loại: dán tất cả, lặp instruction 3 lần, trộn chung 1 khối.
+
 **Nguồn:** from ThinhNH39's data
 
 <details><summary>Explanation</summary>
@@ -3844,6 +3878,8 @@ Choose two
 
 **Answer:** B, D
 
+💡 **Mẹo nhớ:** TRƯỚC khi sửa workflow: **đo chất lượng/thời gian/chi phí hiện tại** (D) + **tìm bước gây lỗi nhiều nhất** (B). Báo lãnh đạo, deploy, viết SOP là việc SAU → loại.
+
 **Nguồn:** from ThinhNH39's data
 
 <details><summary>Explanation</summary>
@@ -3877,6 +3913,8 @@ Choose two
 
 **Answer:** B, D
 
+💡 **Mẹo nhớ:** Phân rã từ trên xuống: **mục tiêu tổng thể** (D) + **các giai đoạn chính** (B) trước; email/schedule chi tiết là việc sau. Loại: thí điểm, rollout, đàm ngân sách.
+
 **Nguồn:** from ThinhNH39's data
 
 <details><summary>Explanation</summary>
@@ -3909,6 +3947,8 @@ Choose two
 - **E.** employee onboarding records used in a separate HR workflow managed by the same team
 
 **Answer:** A, B
+
+💡 **Mẹo nhớ:** Project hợp lệ = thứ phục vụ TRỰC TIẾP việc đó: **format & kỳ vọng đối tượng** (A) + **kho policy hiện hành** (B). Tài liệu của việc khác (slide, hồ sơ khách, onboarding) → loại.
 
 **Nguồn:** from ThinhNH39's data
 
@@ -3944,6 +3984,8 @@ Choose two
 - **E.** a Connector that links to the payroll system to allow team members to submit expense reports directly
 
 **Answer:** B, D
+
+💡 **Mẹo nhớ:** Connector an toàn = **đúng phạm vi team được duyệt** (B) + **read-only tới nguồn công khai** (D). Loại: hồ sơ nhân sự (A), payroll (E), cloud cá nhân trộn file riêng (C).
 
 **Nguồn:** from ThinhNH39's data
 
@@ -3984,6 +4026,8 @@ Choose two
 
 **Answer:** A, E
 
+💡 **Mẹo nhớ:** Rủi ro đạo đức LỚN = đụng quyền lợi con người: **quyết định việc làm không người chịu trách nhiệm** (A) + **đầu ra gây thiệt cho nhóm được bảo vệ** (E). Typo, lệch tone, lệch dấu gạch → nhỏ, loại.
+
 **Nguồn:** from ThinhNH39's data
 
 <details><summary>Explanation</summary>
@@ -4017,6 +4061,8 @@ Choose two
 
 **Answer:** D, E
 
+💡 **Mẹo nhớ:** Claude nhận việc **tổng hợp + nháp** (D literature review, E status update). Loại mọi việc Claude tự QUYẾT: phát hành press release (A), cam kết pháp lý (B), thăng chức (C).
+
 **Nguồn:** from ThinhNH39's data
 
 <details><summary>Explanation</summary>
@@ -4049,6 +4095,8 @@ Choose two
 - ✅ **E.** synthesizing a single executive summary across many long source documents
 
 **Answer:** C, E
+
+💡 **Mẹo nhớ:** Sở trường Claude = NGÔN NGỮ & TỔNG HỢP (C email theo tone/đối tượng, E executive summary). Không: real-time sensor (A), quyết định pháp lý (B), tính toán theo live market (D).
 
 **Nguồn:** from ThinhNH39's data
 
@@ -4087,6 +4135,8 @@ Choose two
 
 **Answer:** D, E
 
+💡 **Mẹo nhớ:** Nói về Claude với stakeholder: **nêu giới hạn & lỗi có thể xảy ra** (D) + **chỗ nào Claude hỗ trợ, chỗ nào người quyết** (E). Mọi câu tuyệt đối 'không bao giờ sai / không cần người' → sai.
+
 **Nguồn:** from ThinhNH39's data
 
 <details><summary>Explanation</summary>
@@ -4122,6 +4172,8 @@ Choose two
 
 **Answer:** A, D
 
+💡 **Mẹo nhớ:** TRƯỚC khi chấm điểm output: **tiêu chí đánh giá** (A) + **ngưỡng đạt/không đạt** (D). Promote, chuyển senior, ghi biên bản là việc SAU → loại.
+
 **Nguồn:** from ThinhNH39's data
 
 <details><summary>Explanation</summary>
@@ -4152,6 +4204,8 @@ Choose two
 - ✅ **E.** Use clear section headers to separate different parts of the input material.
 
 **Answer:** D, E
+
+💡 **Mẹo nhớ:** Context window: **cắt bỏ thứ không liên quan** (D) + **chia mục rõ ràng** (E). Loại: dán nguyên thread email (C), nối tài liệu không dấu (B), tái dùng khối cũ không đổi (A).
 
 **Nguồn:** from ThinhNH39's data
 
@@ -4190,6 +4244,8 @@ Choose two
 
 **Answer:** B, C
 
+💡 **Mẹo nhớ:** Iteration prompt: **so với tiêu chí ban đầu xem có tốt hơn không** (B) + **mỗi lần chỉ sửa đúng 1 điểm yếu đã chẩn đoán** (C). Loại: resubmit y nguyên, 'thử mọi cách diễn đạt', 'càng lặp càng tốt'.
+
 **Nguồn:** from ThinhNH39's data
 
 <details><summary>Explanation</summary>
@@ -4218,6 +4274,8 @@ Choose two
 - **E.** The length of time the workflow has existed in its current form, since well-established processes have been sufficiently validated for AI delegation.
 
 **Answer:** A, B
+
+💡 **Mẹo nhớ:** Tiêu chí Delegation = **việc có đảo ngược được không + hậu quả nếu sai** (A) + **có cần sáng tạo/đồng cảm/phán đoán của người không** (B). Loại tiêu chí lạc đề: độ phức tạp sơ đồ, chức vụ người làm, tuổi đời workflow.
 
 **Nguồn:** from ThinhNH39's data
 
@@ -4251,6 +4309,8 @@ Choose two
 - **E.** Enable the Skill immediately on the basis of strong external reviews, even though the source has not been validated against the organization’s approved-Skill list and the permissions remain unverified.
 
 **Answer:** A, D
+
+💡 **Mẹo nhớ:** Skill bên thứ ba: **đối chiếu danh sách Skill được duyệt** (A) + **xem kỹ quyền nó xin** (D). Không tin vì 'xuất hiện công khai' hay 'review tốt'.
 
 **Nguồn:** from ThinhNH39's data
 
@@ -4287,6 +4347,8 @@ Choose two
 
 **Answer:** A, E
 
+💡 **Mẹo nhớ:** Dữ liệu đưa vào prompt = đã **tẩy danh tính**: redacted (A) + anonymized (E). Loại mọi thứ có tên/ID/lương/hồ sơ cá nhân (B, C, D).
+
 **Nguồn:** from ThinhNH39's data
 
 <details><summary>Explanation</summary>
@@ -4319,6 +4381,8 @@ Choose two
 - **E.** Resubmit the same prompt several times and select the best response.
 
 **Answer:** A, C
+
+💡 **Mẹo nhớ:** Output sai tone/độ chi tiết → **cho 1 mẫu chuẩn** (A) + **nêu tone + đối tượng cụ thể** (C). Loại: 'please do better', 'tăng temperature', 'resubmit nhiều lần chọn cái tốt nhất'.
 
 **Nguồn:** from ThinhNH39's data
 
@@ -4355,6 +4419,8 @@ Choose two
 
 **Answer:** D, E
 
+💡 **Mẹo nhớ:** Xử lý feedback = **hỏi lại khi feedback mơ hồ** (D) + **gắn từng feedback với thay đổi cụ thể** (E). Loại: nhét hết cả feedback mâu thuẫn (B), trì hoãn sang cycle sau (C), bảo vệ bản nháp (A).
+
 **Nguồn:** from ThinhNH39's data
 
 <details><summary>Explanation</summary>
@@ -4390,6 +4456,8 @@ Choose two
 
 **Answer:** B, E
 
+💡 **Mẹo nhớ:** TRƯỚC khi sinh concept campaign: **mục tiêu + chỉ số thành công** (B) + **giọng thương hiệu + đối tượng** (E). Chọn finalist, duyệt, lên lịch là việc SAU → loại.
+
 **Nguồn:** from ThinhNH39's data
 
 <details><summary>Explanation</summary>
@@ -4423,6 +4491,8 @@ You are a knowledge worker evaluating which Claude feature matches each proposed
 
 **Answer:** A, E
 
+💡 **Mẹo nhớ:** Ghép feature–việc: **nhiều nguồn → long-context** (A); **tính toán nhiều bước → tool/calculator** (E). Loại: long-context cho 1 email ngắn, calculator để 'viết lại văn'.
+
 **Nguồn:** from ThinhNH39's data
 
 <details><summary>Explanation</summary>
@@ -4449,6 +4519,8 @@ A business analyst is deciding whether to send one large request or break it int
 - ✅ **E.** Later parts are only worth producing if the earlier factual work is correct.
 
 **Answer:** A, E
+
+💡 **Mẹo nhớ:** Chia nhỏ request khi: **gói nhiều sản phẩm cho nhiều đối tượng** (A) + **phần sau chỉ đáng làm nếu phần trước đúng** (E). Prompt dài do nhiều background (C) KHÔNG phải lý do chia.
 
 **Nguồn:** from ThinhNH39's data
 
@@ -4489,6 +4561,8 @@ A market analyst must produce a competitor briefing drawn from many public sourc
 
 **Answer:** C, D
 
+💡 **Mẹo nhớ:** Brief có dẫn nguồn + sửa nhiều tuần: **Research mode (multi-step + citation)** (C) + **artifact để team sửa ngoài chat** (D). Loại: mail connector lấy fact (B), chat riêng mỗi đối thủ (E), copy-paste trong chat (A).
+
 **Nguồn:** from ThinhNH39's data
 
 <details><summary>Explanation</summary>
@@ -4527,6 +4601,8 @@ A support operations lead must classify a large daily backlog of short inbound m
 - **E.** Use the deepest-reasoning tier for both of the jobs, since the strongest option is never bad.
 
 **Answer:** B, C
+
+💡 **Mẹo nhớ:** **Việc nhiều mà dễ → tier NHANH/RẺ** (C); **một việc rối cần đào sâu → tier SÂU, chấp nhận tốn quota** (B). Loại mọi đáp án dùng chung 1 tier.
 
 **Nguồn:** from ThinhNH39's data
 
@@ -4567,6 +4643,8 @@ A new team member asks how the Claude model tiers actually differ from one anoth
 
 **Answer:** A, D
 
+💡 **Mẹo nhớ:** Phân biệt tier: **SÂU = bài khó + tốn quota hơn** (A); **GIỮA = mặc định nhanh, đủ cho việc thường ngày** (D). Loại: 'chỉ khác văn phong', 'nhẹ = cùng độ sâu chỉ chậm hơn', 'lên tier là fix mọi câu trả lời hời hợt'.
+
 **Nguồn:** from ThinhNH39's data
 
 <details><summary>Explanation</summary>
@@ -4605,6 +4683,8 @@ A strategy lead is planning a market-entry study and wants Claude to help with t
 - ✅ **E.** Ask Claude to draft the research plan and its open questions, then have the team refine it.
 
 **Answer:** B, E
+
+💡 **Mẹo nhớ:** Nghiên cứu thị trường: **Research mode + đối chiếu citation với nguồn** (B) + **nháp plan & câu hỏi mở để team tinh chỉnh** (E). Loại: tin số liệu vì 'nghe tự tin' (A), nhảy thẳng kết luận (C), giấu mục đích nghiên cứu (D).
 
 **Nguồn:** from ThinhNH39's data
 
@@ -4645,6 +4725,8 @@ An analyst is presenting a Claude-assisted workflow to sceptical senior stakehol
 
 **Answer:** B, D
 
+💡 **Mẹo nhớ:** Trình bày với người hoài nghi: **chỗ nào vẫn có người rà và vì sao** (B) + **số liệu đo được từ pilot** (D). Cấm hứa 'không bao giờ sai' (C), 'khỏi kiểm tra' (E).
+
 **Nguồn:** from ThinhNH39's data
 
 <details><summary>Explanation</summary>
@@ -4684,6 +4766,8 @@ A policy team keeps a handbook in a Drive folder that changes weekly, and also h
 
 **Answer:** A, E
 
+💡 **Mẹo nhớ:** Tài liệu ĐỔI HẰNG TUẦN → **Connector tới nguồn sống** (A); tài liệu BẤT BIẾN → **upload vào Project knowledge** (E). Loại: xóa bản gốc (B), upload 1 lần dùng cả năm (C), paste vào từng chat (D).
+
 **Nguồn:** from ThinhNH39's data
 
 <details><summary>Explanation</summary>
@@ -4722,6 +4806,8 @@ Several engineers tell a site coordinator that Claude's shift-handover digests '
 - **E.** Switch the digests into a table format, since open risks may then be easier to spot in a table.
 
 **Answer:** A, C
+
+💡 **Mẹo nhớ:** Feedback mơ hồ 'skip open risks' → **xin ví dụ cụ thể + nêu tên risk bị sót** (A) + **đối chiếu digest với shift log** (C). Chưa chẩn đoán xong thì đừng sửa instruction, đổi format, hay bắt chấm điểm.
 
 **Nguồn:** from ThinhNH39's data
 
@@ -4772,6 +4858,8 @@ Which sequence of decomposed steps is correct?
 
 **Answer:** A
 
+💡 **Mẹo nhớ:** Journey map: **AI đi** (persona + phạm vi: 2) → **đi qua đâu** (giai đoạn chính: 5) → **chạm vào đâu** (touchpoint: 1) → **đau ở đâu** (pain point: 3) → **vẽ tổng hợp** (4). Chuỗi 2-5-1-3-4 → A.
+
 **Nguồn:** from ThinhNH39's data
 
 <details><summary>Explanation</summary>
@@ -4802,6 +4890,8 @@ You are a knowledge worker moving from a long, drifting conversation to a fresh,
 - **D.** 3, 2, 4, 1, 5
 
 **Answer:** B
+
+💡 **Mẹo nhớ:** Chuyển sang chat mới: **tóm tắt trước** (2) → **gom tài liệu cần tái dùng vào Project** (3, 4) → **chat mới + dán tóm tắt** (1) → **làm tiếp** (5). Chuỗi 2-3-4-1-5 → B.
 
 **Nguồn:** from ThinhNH39's data
 
@@ -4838,6 +4928,8 @@ A business analyst is transforming a stakeholder’s sticky-note request into a 
 
 **Answer:** C
 
+💡 **Mẹo nhớ:** Sticky note → prompt: **việc gì** (3) → **cho ai + quyết định gì** (1) → **ngữ cảnh + ràng buộc** (5) → **yêu cầu output** (4) → **gửi** (2). Chuỗi 3-1-5-4-2 → C.
+
 **Nguồn:** from ThinhNH39's data
 
 <details><summary>Explanation</summary>
@@ -4873,6 +4965,8 @@ You are a Claude associate conducting an ethics review of a Claude-assisted deli
 
 **Answer:** C
 
+💡 **Mẹo nhớ:** Ethics review: **ai bị ảnh hưởng** (3) → **soi công bằng/chính xác** (5) → **minh bạch cho ai** (1) → **xử lý/escalate** (4) → **lưu hồ sơ** (2). Chuỗi 3-5-1-4-2 → C.
+
 **Nguồn:** from ThinhNH39's data
 
 <details><summary>Explanation</summary>
@@ -4903,6 +4997,8 @@ You are a business analyst assessing a Claude-generated business case against th
 - ✅ **D.** 3, 5, 1, 2, 4
 
 **Answer:** D
+
+💡 **Mẹo nhớ:** Chấm business case: **tiêu chí TRƯỚC** (3) → **đọc trọn** (5) → **so nguồn + chủ đề** (1) → **ghi thiếu sót** (2) → **kết luận** (4). Chuỗi 3-5-1-2-4 → D.
 
 **Nguồn:** from ThinhNH39's data
 
@@ -4937,6 +5033,8 @@ Which diagnostic-step sequence is correct?
 
 **Answer:** D
 
+💡 **Mẹo nhớ:** Gỡ lỗi output: **đọc output tìm lỗi** (3) → **đối chiếu prompt** (4) → **giả thuyết** (1) → **đổi 1 thứ, quan sát** (2) → **ghi lại** (5). Chuỗi 3-4-1-2-5 → D.
+
 **Nguồn:** from ThinhNH39's data
 
 <details><summary>Explanation</summary>
@@ -4970,6 +5068,8 @@ What is the correct sequence of cycle steps?
 
 **Answer:** C
 
+💡 **Mẹo nhớ:** Vòng feedback hằng tuần: **ghi feedback** (3) → **chọn 1-2 điều chỉnh** (1) → **chạy + so cycle trước** (2) → **ghi kết quả** (4) → **quyết định tiếp** (5). Chuỗi 3-1-2-4-5 → C.
+
 **Nguồn:** from ThinhNH39's data
 
 <details><summary>Explanation</summary>
@@ -5000,6 +5100,8 @@ You are a process consultant incorporating Claude into an existing weekly workfl
 - **D.** 1, 2, 4, 5, 3
 
 **Answer:** A
+
+💡 **Mẹo nhớ:** Tích hợp vào workflow: **ghi hiện trạng** (2) → **chia việc người/Claude** (4) → **rõ input/output/hand-off** (5) → **thí điểm nhỏ** (1) → **cập nhật tài liệu** (3). Chuỗi 2-4-5-1-3 → A.
 
 **Nguồn:** from ThinhNH39's data
 
@@ -5038,6 +5140,8 @@ What is the correct sequence of review steps?
 
 **Answer:** D
 
+💡 **Mẹo nhớ:** Soi brief đối thủ: **đọc trọn** (5) → **chỉ ra claim/số liệu cần kiểm** (4) → **đối chiếu nguồn** (1) → **ghi lại chỗ không có căn cứ** (3) → **quyết định** (2). Chuỗi 5-4-1-3-2 → D.
+
 **Nguồn:** from ThinhNH39's data
 
 <details><summary>Explanation</summary>
@@ -5071,6 +5175,8 @@ What is the correct sequence of optimization steps?
 
 **Answer:** B
 
+💡 **Mẹo nhớ:** Tối ưu: **vẽ hiện trạng** (4) → **đo tìm nút thắt** (3) → **sửa đúng chỗ nghẽn** (1) → **thí điểm nhỏ** (5) → **triển khai rộng + ghi lại** (2). Chuỗi 4-3-1-5-2 → B.
+
 **Nguồn:** from ThinhNH39's data
 
 <details><summary>Explanation</summary>
@@ -5101,6 +5207,8 @@ You are a Claude associate evaluating a proposed Claude use case before approvin
 - ✅ **D.** 3, 5, 1, 4, 2
 
 **Answer:** D
+
+💡 **Mẹo nhớ:** Đánh giá use case: **tác động + hậu quả + đảo ngược được không** (3) → **dữ liệu gì, nhạy cảm không** (5) → **so policy + luật** (1) → **quyết định** (4) → **ghi lại** (2). Chuỗi 3-5-1-4-2 → D.
 
 **Nguồn:** from ThinhNH39's data
 
@@ -5138,6 +5246,8 @@ What is the correct sequence of steps?
 
 **Answer:** B
 
+💡 **Mẹo nhớ:** Gom yêu cầu: **gom + gán nhãn nguồn** (4) → **đưa Claude prompt trích xuất** (3) → **nhóm + cờ xung đột** (1) → **đối chiếu nguồn gốc** (2) → **chốt** (5). Chuỗi 4-3-1-2-5 → B.
+
 **Nguồn:** from ThinhNH39's data
 
 <details><summary>Explanation</summary>
@@ -5174,6 +5284,8 @@ You are a procurement associate breaking down a vendor-evaluation task. Which de
 
 **Answer:** A
 
+💡 **Mẹo nhớ:** Đánh giá vendor: **tiêu chí TRƯỚC → gom dữ liệu theo tiêu chí → chấm & xếp hạng**. Chỉ A đúng thứ tự; mọi đáp án chấm/xếp hạng trước đều sai.
+
 **Nguồn:** from ThinhNH39's data
 
 <details><summary>Explanation</summary>
@@ -5205,6 +5317,8 @@ You are a knowledge worker determining whether to escalate Claude-generated outp
 
 **Answer:** C
 
+💡 **Mẹo nhớ:** Escalate? **hậu quả nếu sai** (1) → **rủi ro chất lượng output** (5) → **so ngưỡng escalate của tổ chức** (3) → **chọn dùng/sửa/escalate** (4) → **ghi lại** (2). Chuỗi 1-5-3-4-2 → C.
+
 **Nguồn:** from ThinhNH39's data
 
 <details><summary>Explanation</summary>
@@ -5233,6 +5347,8 @@ A team is setting up a new recurring weekly task and has to decide how much reas
 - ✅ **D.** Write down what good output means, then run a real sample on the default tier, then compare that sample against the definition, then change tier only where it falls short.
 
 **Answer:** D
+
+💡 **Mẹo nhớ:** Chọn tier: **viết CHUẨN chất lượng TRƯỚC → chạy mẫu thật trên tier MẶC ĐỊNH → so chuẩn → chỉ đổi tier chỗ thiếu**. Chọn D; mọi đáp án chạy nhiều tier/cảm tính trước đều sai.
 
 **Nguồn:** from ThinhNH39's data
 
@@ -5267,6 +5383,8 @@ A market research manager has been asked to summarise survey free-text responses
 
 **Answer:** C
 
+💡 **Mẹo nhớ:** Khảo sát có tên/công ty: **check consent + policy TRƯỚC** → **gỡ danh tính không cần** → **chạy + rà trước khi phát hành** → **ghi chú đã gỡ gì**. Chỉ C bắt đầu bằng bước check consent → chọn C.
+
 **Nguồn:** from ThinhNH39's data
 
 <details><summary>Explanation</summary>
@@ -5299,6 +5417,8 @@ An analyst wants to get more done inside her weekly allowance without the qualit
 - **D.** Work through follow-ups that refer back to it; open a new chat for the next unrelated task; decide what she needs before starting; put the request and the relevant material in the opening message.
 
 **Answer:** C
+
+💡 **Mẹo nhớ:** Tiết kiệm quota: **nghĩ trước cần gì → nạp đủ request + tài liệu ngay tin đầu → follow-up trong cùng chat → việc mới thì chat mới**. Chọn C.
 
 **Nguồn:** from ThinhNH39's data
 

@@ -4281,6 +4281,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answer from the source:\nC. Turn off the connectors and tools this task does not need, and switch them back on later.\n\nCorrect. Turning off tools and connectors that a task does not need is a recognised way to keep routine work efficient, and they can be re-enabled when the next task needs them.\n\n**A.** An instruction in every message is a per-message reminder rather than a change to the setup.\n\n**B.** An empty project addresses knowledge documents, not the tools and connections that stay enabled.\n\n**C.** Correct. Turning off tools and connectors that a task does not need is a recognised way to keep routine work efficient, and they can be re-enabled when the next task needs them.\n\n**D.** Removing them permanently costs her the reconnection work every time the other tasks come round.",
+  "tip": "Việc lặt vặt mà connector/tool không cần → **TẮT tạm thời, bật lại sau** (C). Bẫy: 'xóa vĩnh viễn' (D) hay 'dặn lại mỗi tin nhắn' (A) đều quá tay / quá rườm.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -4325,6 +4326,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answers from the source:\nA. synthesizing themes across approved customer feedback under aggregation rules\nE. drafting an internal training summary from approved internal documentation\n\nSynthesizing approved customer feedback under aggregation controls and creating internal training summaries from approved internal documentation are bounded, low-risk information-processing tasks. Promotion decisions are employment-related high-impact decisions, while diagnostic support and client-facing legal drafting involve healthcare and legal guidance, respectively; these domains require heightened safeguards and are not routine team-approved use cases merely because a human reviews the output.\n\n#### Learn more\n\n- Anthropic Usage Policy Update",
+  "tip": "Use case 'được duyệt' = tổng hợp từ tài liệu **NỘI BỘ ĐÃ DUYỆT** (A feedback khách, E tài liệu đào tạo). Cứ đụng thăng chức (B), y khoa (C), pháp lý (D) → loại ngay.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -4369,6 +4371,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answers from the source:\nA. Confirm that the planned Code Execution task aligns with the organization’s data classification policy and escalate to the appropriate contact if the data sensitivity exceeds approved use.\nB. Review the file for sensitive, confidential, or regulated fields before upload, and remove or redact any fields that are not required for the planned Code Execution analysis.\n\nData should be handled according to the organization’s classification policy, with escalation when the planned use exceeds approved sensitivity limits. Files should also be reviewed before upload so that sensitive, confidential, or regulated fields not needed for the analysis are removed or redacted. A sandboxed execution environment does not eliminate these policy and data-minimization obligations.",
+  "tip": "Trước khi upload file cho Code Execution: **so policy phân loại dữ liệu** (A) + **gỡ/che trường nhạy cảm** (B). Mọi đáp án 'bỏ qua review vì gấp / vì sandbox' → sai.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -4413,6 +4416,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answers from the source:\nC. extracting the standard reference material into a Project to avoid repeating it\nE. adding a quality check on outputs before they enter the downstream process\n\nClaude Projects use uploaded knowledge as context across all chats in the Project, so placing standard reference material there avoids repeatedly supplying the same context in a recurring workflow. A quality check before output enters a downstream process prevents incorrect or unsuitable results from being propagated. Workspace names, step labels, and document headings improve organization or readability but do not add reusable Claude context or an output-control mechanism.\n\n#### Learn more\n\n- How can I create and manage projects?\n\n- Understanding Claude's personalization features",
+  "tip": "Cải thiện workflow thực chất = **bỏ tài liệu chuẩn vào Project** (C) + **thêm bước kiểm tra chất lượng** (E). Đổi tên, gắn nhãn, sắp tiêu đề chỉ là đẹp vỏ → loại.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -4457,6 +4461,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answers from the source:\nA. the brand voice and the tonal expectations the writing must follow\nE. the standard structure and the length expectations for typical deliverables\n\nWriting-project instructions should set the reusable requirements that apply to the project’s outputs, including the brand voice and tonal requirements, as well as the standard structure and expected length of typical deliverables. Project instructions can direct how ChatGPT responds within that project, including style, concision, and formatting.\n\n#### Learn more\n\n- Projects in ChatGPT",
+  "tip": "Custom instructions cho Project viết lách = yêu cầu CHUNG cho đầu ra: **giọng thương hiệu + tone** (A) + **cấu trúc + độ dài chuẩn** (E). Loại mấy thứ cá nhân/ngoài lề (gu riêng của ai đó, tin nhắn nội bộ).",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -4501,6 +4506,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answers from the source:\nB. Define a brief output verification step in which the human reviewer confirms the computed result against an expected range or sanity check before the output advances to downstream consumers.\nD. Standardize the input file format the step expects, so each run of the Code Execution step receives consistent input and produces comparable, verifiable output across recurring weekly cycles.\n\nRecurring automated processing is most reliable when each execution receives a consistent input structure, allowing outputs to be compared and verified across cycles. Successful code execution only establishes that the code ran; it does not establish that the computed result is valid for the business context. A human reviewer’s expected-range or sanity check provides a control before downstream consumers receive the output.",
+  "tip": "Code Execution định kỳ: **chuẩn hóa format ĐẦU VÀO** (D) + **người rà ĐẦU RA theo sanity check** (B). Loại: bỏ human review (E), không document (C), format lung tung (A).",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -4545,6 +4551,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answers from the source:\nA. factual accuracy of the claims made against the supplied source material\nE. alignment of the output with the requested format and length constraints\n\nA reliable evaluation of an LLM-generated business brief measures factual grounding against the supplied material and task fidelity to the requested output requirements, including format and length. These criteria are specific, measurable, and directly relevant to the brief’s intended use.\n\n#### Learn more\n\n- Define success criteria and build evaluations\n\n- Reduce hallucinations\n\n> **⚠️ Answer keys disagree**\n> Another practice source rewrites this item as “select three” and also accepts B (consistency with the organization’s tone guidelines). This course keeps the original two-answer item and its key.\n\n#### Alternative reasoning (supports A, B and C)\n\n- Style consistency evaluates whether the brief follows the organization’s established voice, terminology and audience expectations, and Anthropic’s evaluation guidance lists tone and style among valid evaluation dimensions.",
+  "tip": "Chấm bài brief = **Đúng nguồn** (A) + **Đúng yêu cầu format/độ dài** (E). Không chấm theo 'word count ngành' (C) hay 'có đủ mục executive summary' (D).",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -4589,6 +4596,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answers from the source:\nC. Identify and edit or delete entries that are stale, inaccurate, or no longer relevant, and add context Claude has not automatically captured but the workflow continues to need.\nE. Export the current memories as a backup before making changes, so prior context can be restored if a maintenance edit unintentionally removes information the workflow still depends on.\n\nEffective memory maintenance includes reviewing and updating stored context so it remains current, accurate, and useful; obsolete or incorrect entries should be edited or removed, while necessary missing context should be added. Backing up existing memories before changes provides a recovery path if an edit accidentally removes context the workflow still requires. Anthropic’s memory guidance recommends regularly reviewing and updating memory as projects evolve.\n\n#### Learn more\n\n- Manage Claude Code memory",
+  "tip": "Bảo trì Memory = **sửa/xóa entry lỗi thời + bổ sung thiếu** (C) + **backup trước khi sửa** (E). Loại mọi đáp án cực đoan: xóa sạch, tắt hẳn, để nguyên không đụng.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -4633,6 +4641,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answers from the source:\nD. a clear statement of the task that the model must perform\nE. relevant context such as the audience and the goal of the task\n\nEffective business prompts specify the task the model is expected to perform and provide relevant context—such as the intended audience and the task goal—so the response can be targeted, appropriate, and useful.",
+  "tip": "Prompt chuẩn cần **nhiệm vụ rõ ràng** (D) + **ngữ cảnh: đối tượng & mục tiêu** (E). Tone thân thiện, kể chuyện, liệt kê sản phẩm → không phải thành phần bắt buộc.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -4677,6 +4686,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answers from the source:\nB. Confirm the Connector is on the approved-vendor list maintained by IT.\nC. Confirm the data classification of the source and the team’s permission to use it.\n\nAuthorizing a connector requires governance validation: the connector must be approved by IT, and the data source’s classification and the team’s permission to use it must be confirmed. These checks establish vendor and data-access compliance before a connection is authorized.",
+  "tip": "TRƯỚC khi cấp Connector: **IT đã duyệt vendor** (B) + **rõ phân loại dữ liệu & quyền dùng** (C). Migrate/train/decommission là việc SAU → loại. Dạng 'BEFORE' = chọn bước chuẩn bị, không chọn bước thi hành.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -4721,6 +4731,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answers from the source:\nC. open exploratory prompting for early-stage strategic brainstorming on a new market\nE. rigid templated prompting for monthly compliance reports against a fixed schema\n\nOpen exploratory prompting supports divergent thinking during early-stage strategic brainstorming for a new market. Rigid templated prompting supports repeatable monthly compliance reports that must conform to a fixed schema.",
+  "tip": "Ghép chiến lược–loại việc: **ý tưởng ban đầu → OPEN khám phá** (C); **báo cáo định kỳ theo schema cố định → TEMPLATE cứng** (E). Hai cặp đảo ngược (template cho ý tưởng, open cho pháp lý) là bẫy.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -4765,6 +4776,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answers from the source:\nC. a higher-capability model for complex multi-step legal reasoning under review\nE. a lighter, faster model for routine FAQ-style replies under tight latency budgets\n\nHigher-capability models are appropriate for complex, multi-step reasoning tasks such as legal analysis, where stronger reasoning quality is needed and human review can validate the result. Lighter, faster models are appropriate for routine, well-defined FAQ responses when low latency is a priority. Model selection should be based on task complexity, quality needs, cost, and latency—not price alone.\n\n#### Learn more\n\n- Models | OpenAI API",
+  "tip": "**Model MẠNH cho việc khó nhiều bước** (legal reasoning) (C); **model NHẸ cho việc lặp, cần nhanh** (FAQ) (E). Không chọn vì 'đắt nhất', không gán model nhẹ cho tổng hợp sâu.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -4809,6 +4821,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answers from the source:\nA. Define the quality bar, the latency tolerance, and the expected request volume.\nC. Choose a candidate model based on the requirements profile and known capabilities.\n\nA production model evaluation needs measurable success criteria and operational constraints—including quality, latency, and expected request volume—so results can be judged against the workload’s requirements. Candidate models must also be shortlisted according to that requirements profile and their known capabilities before they are evaluated on representative traffic. Anthropic guidance calls for defining measurable success criteria before building evaluations, and AWS guidance describes benchmarking candidate models against a workload-specific evaluation set after determining the required quality and latency characteristics.\n\n#### Learn more\n\n- Define success criteria and build evaluations — Claude Platform Docs\n\n- Implement task-appropriate model selection strategies — AWS Well-Architected Agentic AI Lens",
+  "tip": "TRƯỚC khi test model: **đặt chuẩn chất lượng/latency/lưu lượng** (A) + **chọn ứng viên theo hồ sơ yêu cầu** (C). Retest version mới, promote, sign-off là việc SAU → loại.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -4853,6 +4866,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answers from the source:\nB. Identify the stakeholder groups and what each group needs to understand\nC. Define the key facts about Claude’s role and the boundaries that apply.\n\nEffective stakeholder messaging requires identifying each stakeholder group and what it needs to understand, along with defining the key facts about Claude’s role and the boundaries that apply. These inputs establish the message content and audience framing before drafting begins.",
+  "tip": "TRƯỚC khi viết tin stakeholder: **xác định nhóm người nhận + họ cần hiểu gì** (B) + **chốt sự kiện chính + giới hạn** (C). Archive/gửi/họp follow-up là việc SAU → loại.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -4897,6 +4911,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answers from the source:\nB. Restate constraints and goals when the focus shifts to a new subtopic.\nC. Periodically summarize decisions made so far to compress the working state.\n\nReasserting goals and constraints when the discussion moves to a new subtopic maintains alignment with the project’s requirements. Periodically summarizing decisions preserves the important working state in a compact form, helping the model maintain coherence as the conversation approaches context-window limits.\n\n#### Learn more\n\n- Anthropic Claude Platform Docs: Glossary — Context window",
+  "tip": "Hội thoại dài: **nhắc lại ràng buộc & mục tiêu khi đổi chủ đề** (B) + **tổng kết định kỳ** (C). Loại: mở thread mới cho từng câu, nhảy chủ đề, không tóm tắt.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -4941,6 +4956,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answers from the source:\nB. Disable Memory contribution for the conversation if Incognito mode is not used, so the confidential figure is not retained as persistent context that could surface in later unrelated sessions.\nE. Open the conversation in Incognito mode, which prevents the conversation from contributing to Memory and avoids persistent retention of the confidential pre-announcement figure across sessions.\n\nConfidential financial information should not be allowed to become persistent context that could be surfaced in later, unrelated sessions. Disable the conversation’s Memory contribution when using a standard conversation, or use Incognito mode to prevent the conversation from contributing to Memory. Anthropic also advises care when sharing highly sensitive financial information and confidential business documents.\n\n#### Learn more\n\n- Anthropic Help Center: Sensitive data in Claude conversations",
+  "tip": "Số liệu MẬT chưa công bố = **Incognito** (E) hoặc **tắt Memory contribution** (B). Không bao giờ chọn 'để mặc định', 'bật Memory để tiện sau này'.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -4985,6 +5001,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answers from the source:\nB. Mark each source clearly with delimiters so the model can attribute claims correctly.\nE. Place the most reference-critical material near the beginning or end of context.\n\nClear, descriptive delimiters such as XML tags separate documents, metadata, instructions, and inputs, reducing ambiguity and supporting correct source attribution. For long-context work, placing long-form reference material near the top and the task query near the end improves performance; therefore, reference-critical content should be positioned near a context boundary rather than buried in the middle.\n\n#### Learn more\n\n- Anthropic Claude prompting best practices",
+  "tip": "Context window: **ngăn nguồn bằng delimiter** (B) + **đặt tài liệu quan trọng gần đầu/cuối** (E). Loại: dán tất cả, lặp instruction 3 lần, trộn chung 1 khối.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -5029,6 +5046,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answers from the source:\nB. Identify the steps that contribute most to time, cost, or quality issues.\nD. Measure the current workflow's quality, time, and cost across recent runs.\n\nWorkflow optimization requires a baseline measurement of current quality, time, and cost, plus identification of the steps creating the greatest time, cost, or quality issues. Those diagnostics establish what to change and provide a basis for evaluating whether the revised workflow improves outcomes.",
+  "tip": "TRƯỚC khi sửa workflow: **đo chất lượng/thời gian/chi phí hiện tại** (D) + **tìm bước gây lỗi nhiều nhất** (B). Báo lãnh đạo, deploy, viết SOP là việc SAU → loại.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -5073,6 +5091,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answers from the source:\nB. Identify the major phases of the onboarding experience.\nD. Define the overall objective of the onboarding experience.\n\nA sound high-level decomposition begins by defining the onboarding experience’s overall objective and identifying its major phases. Those decisions establish the structure and purpose that detailed artifacts, such as exact email copy and scheduling, must follow.",
+  "tip": "Phân rã từ trên xuống: **mục tiêu tổng thể** (D) + **các giai đoạn chính** (B) trước; email/schedule chi tiết là việc sau. Loại: thí điểm, rollout, đàm ngân sách.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -5117,6 +5136,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answers from the source:\nA. the summary format and the audience expectations the summaries must meet\nB. the current policy library that the summaries are drawn from\n\nProject instructions can define how ChatGPT should respond, including required format and audience expectations. A Project can also contain reference materials that ChatGPT uses to produce informed results, so the current policy library belongs in the policy-summary workflow. Unrelated training, legal-case, and HR-onboarding materials are outside that workflow and should not be added as its context.\n\n#### Learn more\n\n- Projects in ChatGPT",
+  "tip": "Project hợp lệ = thứ phục vụ TRỰC TIẾP việc đó: **format & kỳ vọng đối tượng** (A) + **kho policy hiện hành** (B). Tài liệu của việc khác (slide, hồ sơ khách, onboarding) → loại.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -5161,6 +5181,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answers from the source:\nB. a Connector that links to the team's project management workspace under approved scope\nD. a read-only Connector that links to the public knowledge base for reference content\n\nAppropriate Connector use follows least privilege, approved role-scoped access, and read-only access where writing is unnecessary. A Connector limited to an approved team project-management workspace and a read-only Connector to public reference content meet those constraints. Personnel, personal mixed-use storage, and payroll systems expose sensitive data or high-impact capabilities beyond the stated needs.\n\n#### Learn more\n\n- Admin Controls, Security, and Compliance in Apps\n\n- Apps in ChatGPT",
+  "tip": "Connector an toàn = **đúng phạm vi team được duyệt** (B) + **read-only tới nguồn công khai** (D). Loại: hồ sơ nhân sự (A), payroll (E), cloud cá nhân trộn file riêng (C).",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -5205,6 +5226,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answers from the source:\nA. decisions that materially affect a person’s employment without human accountability\nE. outputs that systematically disadvantage members of a protected group\n\nHigh-impact employment decisions require human accountability because they can materially affect a person’s livelihood. Outputs that systematically disadvantage a protected group create discriminatory harm and are therefore a critical ethical concern.",
+  "tip": "Rủi ro đạo đức LỚN = đụng quyền lợi con người: **quyết định việc làm không người chịu trách nhiệm** (A) + **đầu ra gây thiệt cho nhóm được bảo vệ** (E). Typo, lệch tone, lệch dấu gạch → nhỏ, loại.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -5249,6 +5271,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answers from the source:\nD. synthesizing a literature review across many uploaded research documents\nE. drafting a structured project status update from a set of meeting notes\n\nClaude can synthesize information across uploaded research documents to support a literature review and can turn meeting notes into a structured project-status-update draft. These are assistive drafting and summarization tasks that remain subject to human review, unlike autonomous final press approval, legally binding commitments, or sole-model employment decisions.",
+  "tip": "Claude nhận việc **tổng hợp + nháp** (D literature review, E status update). Loại mọi việc Claude tự QUYẾT: phát hành press release (A), cam kết pháp lý (B), thăng chức (C).",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -5293,6 +5316,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answers from the source:\nC. drafting a tone-and-audience-aware customer-facing email under human review\nE. synthesizing a single executive summary across many long source documents\n\nClaude is designed for language and analysis tasks, including generating text and summarizing source material. It can draft a customer-facing email using specified tone and audience requirements under human review, and its large context capacity supports synthesizing an executive summary from numerous long documents. Binding legal judgments, exact financial settlement calculations using live inputs, and real-time anomaly detection require specialized controls, authoritative data, or deterministic and accountable decision processes beyond those language-model strengths.\n\n#### Learn more\n\n- Intro to Claude\n\n- Citations",
+  "tip": "Sở trường Claude = NGÔN NGỮ & TỔNG HỢP (C email theo tone/đối tượng, E executive summary). Không: real-time sensor (A), quyết định pháp lý (B), tính toán theo live market (D).",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -5337,6 +5361,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answers from the source:\nD. a clear statement of the limits and known failure modes of the integration\nE. an honest description of where Claude assists and where humans retain decisions\n\nClaude can generate factually incorrect or contextually inconsistent output, and mitigation techniques do not eliminate that risk; critical information still requires validation. Appropriate stakeholder communication therefore states the integration’s limitations and known failure modes, while honestly defining Claude’s assistance role and the decisions that remain with humans.\n\n#### Learn more\n\n- Reduce hallucinations — Claude Platform Docs",
+  "tip": "Nói về Claude với stakeholder: **nêu giới hạn & lỗi có thể xảy ra** (D) + **chỗ nào Claude hỗ trợ, chỗ nào người quyết** (E). Mọi câu tuyệt đối 'không bao giờ sai / không cần người' → sai.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -5381,6 +5406,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answers from the source:\nA. Define the evaluation criteria that matter for the task at hand.\nD. Specify the threshold that distinguishes acceptable from unacceptable output.\n\nAn evaluation checklist requires task-relevant criteria to determine what quality dimensions are assessed and an acceptance threshold to determine whether the assessed output passes. Those definitions must exist before any score can be assigned; production routing, escalation, and audit recording are downstream activities.",
+  "tip": "TRƯỚC khi chấm điểm output: **tiêu chí đánh giá** (A) + **ngưỡng đạt/không đạt** (D). Promote, chuyển senior, ghi biên bản là việc SAU → loại.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -5425,6 +5451,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answers from the source:\nD. Trim irrelevant material before submitting the request to keep context focused.\nE. Use clear section headers to separate different parts of the input material.\n\nA context window has finite input capacity, so removing irrelevant content keeps the available tokens focused on information needed for the task. Clear section headers delineate separate input materials and make their relationships and purposes easier for the model to interpret. Oversized inputs can otherwise require truncation or fail when they exceed the model’s input limit.\n\n#### Learn more\n\n- OpenAI API Reference — Responses truncation\n\n- OpenAI API — Models",
+  "tip": "Context window: **cắt bỏ thứ không liên quan** (D) + **chia mục rõ ràng** (E). Loại: dán nguyên thread email (C), nối tài liệu không dấu (B), tái dùng khối cũ không đổi (A).",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -5469,6 +5496,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answers from the source:\nB. Output comparison against original criteria validates whether iteration helped.\nC. Iteration is most productive when each change targets a specific diagnosed weakness.\n\nPrompt iteration should be guided by explicit evaluation criteria: comparing revised output with the original criteria shows whether the change helped. Iterations are most effective when each revision addresses a specific identified weakness, rather than making arbitrary or repeated changes.",
+  "tip": "Iteration prompt: **so với tiêu chí ban đầu xem có tốt hơn không** (B) + **mỗi lần chỉ sửa đúng 1 điểm yếu đã chẩn đoán** (C). Loại: resubmit y nguyên, 'thử mọi cách diễn đạt', 'càng lặp càng tốt'.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -5513,6 +5541,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answers from the source:\nA. The reversibility of the task and the consequence of an error, which together indicate whether the step is safe to delegate to Claude or should be retained for human decision-making.\nB. The need for human creativity, empathy, or judgment in the step, which indicates whether the task is appropriate for AI delegation or requires the human capabilities Claude cannot provide.\n\nDelegation strategically divides work between humans and AI based on the nature and stakes of each task. Error consequence and reversibility determine whether delegation is acceptably safe, while tasks requiring human expertise, creativity, empathy, or judgment should remain human-led. The AI Fluency Framework specifically identifies human expertise, creativity, and judgment as considerations when distributing work between people and AI.\n\n#### Learn more\n\n- Anthropic AI Fluency: Delegation",
+  "tip": "Tiêu chí Delegation = **việc có đảo ngược được không + hậu quả nếu sai** (A) + **có cần sáng tạo/đồng cảm/phán đoán của người không** (B). Loại tiêu chí lạc đề: độ phức tạp sơ đồ, chức vụ người làm, tuổi đời workflow.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -5557,6 +5586,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answers from the source:\nA. Verify the source of the Skill against the organization’s approved-Skill list before enabling it within claude.ai or any Project the team uses for its work.\nD. Review the permissions and capabilities the Skill requests and confirm that the requested access is appropriate for the task the Skill is intended to perform.\n\nThird-party Skills should be enabled only from trusted, organization-approved sources, and their requested capabilities and access should be reviewed to ensure they are necessary and appropriate for the intended task. Public listings or favorable reviews do not substitute for validating provenance and applying least-privilege access.\n\n#### Learn more\n\n- Use skills in Claude",
+  "tip": "Skill bên thứ ba: **đối chiếu danh sách Skill được duyệt** (A) + **xem kỹ quyền nó xin** (D). Không tin vì 'xuất hiện công khai' hay 'review tốt'.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -5601,6 +5631,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answers from the source:\nA. a redacted job description that the model will adapt for a posting\nE. an anonymized summary of an HR policy that the model will rephrase\n\nA redacted job description and an anonymized HR-policy summary are appropriately minimized and do not contain identifiable or sensitive employee information. Employee accommodation records, identifiers and hire dates, and named salary information are confidential HR data and are unsuitable for routine prompting.",
+  "tip": "Dữ liệu đưa vào prompt = đã **tẩy danh tính**: redacted (A) + anonymized (E). Loại mọi thứ có tên/ID/lương/hồ sơ cá nhân (B, C, D).",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -5645,6 +5676,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answers from the source:\nA. Provide an example of an output that meets the desired standard.\nC. Add a specific tone descriptor and a concrete audience to the prompt.\n\nA representative example gives Claude a concrete standard for the desired response, including its tone and level of detail. Explicitly naming the desired tone and a specific audience also supplies actionable constraints that guide style, vocabulary, and appropriate depth. Anthropic recommends clear, explicit instructions and notes that Claude pays attention to details and examples.\n\n#### Learn more\n\n- Claude 4 prompt engineering best practices",
+  "tip": "Output sai tone/độ chi tiết → **cho 1 mẫu chuẩn** (A) + **nêu tone + đối tượng cụ thể** (C). Loại: 'please do better', 'tăng temperature', 'resubmit nhiều lần chọn cái tốt nhất'.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -5689,6 +5721,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answers from the source:\nD. asking clarifying questions when feedback is ambiguous before acting on it\nE. mapping each piece of feedback to the specific change made in the next draft\n\nAmbiguous feedback should be clarified before it is applied so that revisions reflect the reviewer’s intended meaning. Linking every feedback item to its corresponding change creates an auditable revision trail and helps confirm that feedback has been addressed. Claude-generated content should still be reviewed and verified rather than treated as automatically correct.\n\n#### Learn more\n\n- Reduce hallucinations — Claude Platform Docs",
+  "tip": "Xử lý feedback = **hỏi lại khi feedback mơ hồ** (D) + **gắn từng feedback với thay đổi cụ thể** (E). Loại: nhét hết cả feedback mâu thuẫn (B), trì hoãn sang cycle sau (C), bảo vệ bản nháp (A).",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -5733,6 +5766,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answers from the source:\nB. Define the goal of the campaign and the success metrics for the campaign.\nE. Define the brand voice and the audience the concepts will speak to.\n\nCampaign ideation should begin with a clear objective and measurable success metrics, plus the target audience and brand voice that constrain relevance, tone, and style. Concept review, finalist selection, approval preparation, launch scheduling, and rollout planning take place after concepts have been generated.\n\n#### Learn more\n\n- Define success criteria and build evaluations — Claude Platform Docs\n\n- Prompting best practices — Claude Platform Docs",
+  "tip": "TRƯỚC khi sinh concept campaign: **mục tiêu + chỉ số thành công** (B) + **giọng thương hiệu + đối tượng** (E). Chọn finalist, duyệt, lên lịch là việc SAU → loại.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -5777,6 +5811,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answers from the source:\nA. Long-context summarization for a quarterly report distilled from many sources.\nE. Tool use to invoke a calculator for a complex, multi-step pricing calculation.\n\n$1a",
+  "tip": "Ghép feature–việc: **nhiều nguồn → long-context** (A); **tính toán nhiều bước → tool/calculator** (E). Loại: long-context cho 1 email ngắn, calculator để 'viết lại văn'.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -5821,6 +5856,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answers from the source:\nA. It bundles several distinct deliverables that are meant for different audiences and uses.\nE. Later parts are only worth producing if the earlier factual work is correct.\n\nA. Correct. Multiple deliverables with different readers pull the output in different directions, and one response has to compromise. Splitting lets each part be specified properly.\n\nE. Correct. Dependency is a separate signal from bundling: when step two builds on step one, a single pass propagates any early error into everything downstream unchecked.\n\n**A.** Correct. Multiple deliverables with different readers pull the output in different directions, and one response has to compromise. Splitting lets each part be specified properly.\n\n**B.** Unfamiliarity affects how carefully the analyst must review the result, but it says nothing about whether the request itself is structurally overloaded.\n\n**C.** A long prompt is not the same as an overloaded one. Pasting rich source material is good practice and often makes a single-step request work better.\n\n**D.** Output format is a presentation choice. A table can be produced in one step just as easily as prose, so it is not a reason to break the work up.\n\n**E.** Correct. Dependency is a separate signal from bundling: when step two builds on step one, a single pass propagates any early error into everything downstream unchecked.",
+  "tip": "Chia nhỏ request khi: **gói nhiều sản phẩm cho nhiều đối tượng** (A) + **phần sau chỉ đáng làm nếu phần trước đúng** (E). Prompt dài do nhiều background (C) KHÔNG phải lý do chia.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -5865,6 +5901,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answers from the source:\nC. Use Research mode, so the briefing is built by multi-step searching and returns citations.\nD. Ask for the briefing as an artifact, so the team can edit and reuse it outside the chat.\n\nC. Correct. Research mode runs an agentic, multi-step search and returns citations, which is exactly what a sourced competitor briefing needs.\n\nD. Correct. An artifact is the durable, editable deliverable format, so weeks of later editing happen on one object rather than in chat replies.\n\n**A.** Incorrect. Re-pasting an inline answer for every edit is precisely the friction artifacts exist to remove, and versions drift apart quickly.\n\n**B.** Incorrect. An internal mailbox is not the source of public competitor information, and connecting one does not answer the sourcing need here.\n\n**C.** Correct. Research mode runs an agentic, multi-step search and returns citations, which is exactly what a sourced competitor briefing needs.\n\n**D.** Correct. An artifact is the durable, editable deliverable format, so weeks of later editing happen on one object rather than in chat replies.\n\n**E.** Incorrect. Splitting by competitor fragments the briefing and does nothing about sourcing or about the editing the team has ahead of it.",
+  "tip": "Brief có dẫn nguồn + sửa nhiều tuần: **Research mode (multi-step + citation)** (C) + **artifact để team sửa ngoài chat** (D). Loại: mail connector lấy fact (B), chat riêng mỗi đối thủ (E), copy-paste trong chat (A).",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -5909,6 +5946,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answers from the source:\nB. Use the deepest-reasoning tier for the contract dispute, accepting the larger quota it uses.\nC. Use the fastest, cheapest tier for the high-volume classification, where throughput matters.\n\nB. Correct. A tangled one-off analysis is the case where deeper reasoning is worth the meaningfully larger quota it consumes.\n\nC. Correct. High-volume, low-complexity classification is exactly where the fastest and cheapest tier earns its place.\n\n**A.** Incorrect. Tier choice changes depth, speed and quota use, so treating it as incidental is how both of these jobs go wrong.\n\n**B.** Correct. A tangled one-off analysis is the case where deeper reasoning is worth the meaningfully larger quota it consumes.\n\n**C.** Correct. High-volume, low-complexity classification is exactly where the fastest and cheapest tier earns its place.\n\n**D.** Incorrect. The tiers differ in reasoning depth as well as speed, so the lightest tier is a poor fit for a tangled dispute.\n\n**E.** Incorrect. Using the deepest tier for routine classification spends quota on work that does not need the extra reasoning depth.",
+  "tip": "**Việc nhiều mà dễ → tier NHANH/RẺ** (C); **một việc rối cần đào sâu → tier SÂU, chấp nhận tốn quota** (B). Loại mọi đáp án dùng chung 1 tier.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -5953,6 +5991,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answers from the source:\nA. The deepest tier suits genuinely hard problems, and it consumes meaningfully more allowance.\nD. The mid tier is the fast, capable default, and it is the right pick for most everyday work.\n\nA. Correct. The deepest tier buys reasoning depth for harder problems and costs meaningfully more of the usage allowance.\n\nD. Correct. The middle tier is positioned as the fast, capable default that handles most knowledge work well.\n\n**A.** Correct. The deepest tier buys reasoning depth for harder problems and costs meaningfully more of the usage allowance.\n\n**B.** Incorrect. The difference is reasoning depth, speed and cost, not writing style, and the tiers are not interchangeable.\n\n**C.** Incorrect. The lightest tier is the fastest of the three, and it trades some reasoning depth for that speed and low cost.\n\n**D.** Correct. The middle tier is positioned as the fast, capable default that handles most knowledge work well.\n\n**E.** Incorrect. A vague answer usually signals an under-specified prompt, and a deeper tier cannot supply context that was never given.",
+  "tip": "Phân biệt tier: **SÂU = bài khó + tốn quota hơn** (A); **GIỮA = mặc định nhanh, đủ cho việc thường ngày** (D). Loại: 'chỉ khác văn phong', 'nhẹ = cùng độ sâu chỉ chậm hơn', 'lên tier là fix mọi câu trả lời hời hợt'.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -5997,6 +6036,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answers from the source:\nB. Use Research mode and check the citations it returns back against the original sources.\nE. Ask Claude to draft the research plan and its open questions, then have the team refine it.\n\nB. Correct. Research mode returns citations, and checking them against the originals is how a claim is actually verified.\n\nE. Correct. Drafting the plan and the open questions is planning work Claude does well, and the team refining it keeps ownership where it belongs.\n\n**A.** Incorrect. Confident phrasing is not evidence, and market figures used for a real decision need checking against sources.\n\n**B.** Correct. Research mode returns citations, and checking them against the originals is how a claim is actually verified.\n\n**C.** Incorrect. Collapsing a study into one prompt and publishing the result removes every point where a human could catch an error.\n\n**D.** Incorrect. Stating the decision the study supports is what makes the research useful; withholding it produces unfocused output.\n\n**E.** Correct. Drafting the plan and the open questions is planning work Claude does well, and the team refining it keeps ownership where it belongs.",
+  "tip": "Nghiên cứu thị trường: **Research mode + đối chiếu citation với nguồn** (B) + **nháp plan & câu hỏi mở để team tinh chỉnh** (E). Loại: tin số liệu vì 'nghe tự tin' (A), nhảy thẳng kết luận (C), giấu mục đích nghiên cứu (D).",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -6041,6 +6081,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answers from the source:\nB. Where a human still reviews the output, and why that review step has been kept in place.\nD. A specific, measured example of what the workflow improved during the pilot it ran on.\n\nB. Correct. Naming where human review remains, and why, is honest limitation-setting and is what makes the value claim credible.\n\nD. Correct. A measured pilot result is concrete evidence of value rather than an assertion stakeholders are asked to take on trust.\n\n**A.** Incorrect. Benchmark scores are not what a business audience needs, and they say nothing about this workflow's value.\n\n**B.** Correct. Naming where human review remains, and why, is honest limitation-setting and is what makes the value claim credible.\n\n**C.** Incorrect. Good instructions reduce error but do not eliminate it, so this claim is false and will damage trust later.\n\n**D.** Correct. A measured pilot result is concrete evidence of value rather than an assertion stakeholders are asked to take on trust.\n\n**E.** Incorrect. Promising that checking is no longer needed oversells the tool and sets the expectation that will break first.",
+  "tip": "Trình bày với người hoài nghi: **chỗ nào vẫn có người rà và vì sao** (B) + **số liệu đo được từ pilot** (D). Cấm hứa 'không bao giờ sai' (C), 'khỏi kiểm tra' (E).",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -6085,6 +6126,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answers from the source:\nA. Connect the Drive folder, so the weekly handbook changes are picked up from the source.\nE. Upload the fixed annual report into Project knowledge, since its content will not change.\n\nA. Correct. A connector reaches the live source, which is what a document that changes every week needs.\n\nE. Correct. A stable document is well suited to a one-time upload into Project knowledge, where it stays available to every chat.\n\n**A.** Correct. A connector reaches the live source, which is what a document that changes every week needs.\n\n**B.** Incorrect. Deleting the original to leave a single copy destroys the source of truth for no benefit.\n\n**C.** Incorrect. A one-time copy of a weekly-changing handbook goes stale fast and produces confidently outdated answers.\n\n**D.** Incorrect. Re-pasting a whole handbook per chat is the manual work Project knowledge and connectors exist to remove.\n\n**E.** Correct. A stable document is well suited to a one-time upload into Project knowledge, where it stays available to every chat.",
+  "tip": "Tài liệu ĐỔI HẰNG TUẦN → **Connector tới nguồn sống** (A); tài liệu BẤT BIẾN → **upload vào Project knowledge** (E). Loại: xóa bản gốc (B), upload 1 lần dùng cả năm (C), paste vào từng chat (D).",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -6129,6 +6171,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answers from the source:\nA. Ask for two digests where an open risk was missed, with the missing risk actually named.\nC. Compare those digests against the shift logs to see exactly what was left out of them.\n\nA. Correct. Vague feedback cannot be acted on; specific failing examples turn an impression into something diagnosable.\n\nC. Correct on separate grounds: only the source shows whether the risk was absent from the log, buried, or genuinely dropped.\n\n**A.** Correct. Vague feedback cannot be acted on; specific failing examples turn an impression into something diagnosable.\n\n**B.** Changing shared instructions before the cause is known risks fixing the wrong thing for everyone at once.\n\n**C.** Correct on separate grounds: only the source shows whether the risk was absent from the log, buried, or genuinely dropped.\n\n**D.** A score captures sentiment but still never says which risks went missing, or why they went missing.\n\n**E.** A format change may help presentation, but it cannot add a risk the digest never captured.",
+  "tip": "Feedback mơ hồ 'skip open risks' → **xin ví dụ cụ thể + nêu tên risk bị sót** (A) + **đối chiếu digest với shift log** (C). Chưa chẩn đoán xong thì đừng sửa instruction, đổi format, hay bắt chấm điểm.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -6168,6 +6211,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answer from the source:\nA. 2, 5, 1, 3, 4\n\nA customer journey map is grounded in a defined persona and journey scope. Its structure is then established by identifying the persona’s major stages, followed by the touchpoints within those stages. Pain points and opportunities are evaluated at those touchpoints before all findings are synthesized into the final journey map.",
+  "tip": "Journey map: **AI đi** (persona + phạm vi: 2) → **đi qua đâu** (giai đoạn chính: 5) → **chạm vào đâu** (touchpoint: 1) → **đau ở đâu** (pain point: 3) → **vẽ tổng hợp** (4). Chuỗi 2-5-1-3-4 → A.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -6207,6 +6251,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answer from the source:\nB. 2, 3, 4, 1, 5\n\nA focused continuation requires a usable summary before a new chat can receive its starting context. References intended for reuse should be identified and added to Project sources or attached before continuing, because Projects keep related chats, files, and instructions together to preserve context and stay on-task. The new chat can then be validated for alignment before work resumes.\n\n#### Learn more\n\n- Projects in ChatGPT",
+  "tip": "Chuyển sang chat mới: **tóm tắt trước** (2) → **gom tài liệu cần tái dùng vào Project** (3, 4) → **chat mới + dán tóm tắt** (1) → **làm tiếp** (5). Chuỗi 2-3-4-1-5 → B.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -6246,6 +6291,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answer from the source:\nC. 3, 1, 5, 4, 2\n\nA useful structured prompt progresses from the underlying task and intended audience or decision to the relevant context and constraints, followed by explicit output requirements such as length, tone, and format. The complete prompt is submitted only after those elements are defined. Anthropic guidance likewise recommends clear instructions, relevant context, and explicit expected output.\n\n#### Learn more\n\n- Claude 4 Prompt Engineering Best Practices",
+  "tip": "Sticky note → prompt: **việc gì** (3) → **cho ai + quyết định gì** (1) → **ngữ cảnh + ràng buộc** (5) → **yêu cầu output** (4) → **gửi** (2). Chuỗi 3-1-5-4-2 → C.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -6285,6 +6331,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answer from the source:\nC. 3, 5, 1, 4, 2\n\nAn ethics review should establish who may be affected and how, assess the content for fairness and accuracy problems, determine the transparency required for that audience, address or escalate identified concerns, and retain a record of the final outcome and changes.",
+  "tip": "Ethics review: **ai bị ảnh hưởng** (3) → **soi công bằng/chính xác** (5) → **minh bạch cho ai** (1) → **xử lý/escalate** (4) → **lưu hồ sơ** (2). Chuỗi 3-5-1-4-2 → C.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -6324,6 +6371,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answer from the source:\nD. 3, 5, 1, 2, 4\n\nA sound evaluation establishes the acceptance criteria before review, reads the complete business case for context, validates it against source data and required content, records deficiencies, and only then decides whether it is acceptable, needs iteration, or should be escalated.",
+  "tip": "Chấm business case: **tiêu chí TRƯỚC** (3) → **đọc trọn** (5) → **so nguồn + chủ đề** (1) → **ghi thiếu sót** (2) → **kết luận** (4). Chuỗi 3-5-1-2-4 → D.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -6363,6 +6411,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answer from the source:\nD. 3, 4, 1, 2, 5\n\nEffective prompt-output troubleshooting first identifies the precise output defect and compares it with the prompt to establish the relevant mismatch. The resulting evidence supports a causal hypothesis, which should be tested by changing only one targeted element. Documenting the confirmed cause and resolution preserves the result for later reuse.",
+  "tip": "Gỡ lỗi output: **đọc output tìm lỗi** (3) → **đối chiếu prompt** (4) → **giả thuyết** (1) → **đổi 1 thứ, quan sát** (2) → **ghi lại** (5). Chuỗi 3-4-1-2-5 → D.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -6402,6 +6451,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answer from the source:\nC. 3, 1, 2, 4, 5\n\nA closed feedback loop records the review feedback before selecting targeted adjustments. The adjusted cycle is then run and measured against the prior cycle; its changes and outcomes are documented so there is a basis for deciding whether to iterate further, change direction, or escalate.",
+  "tip": "Vòng feedback hằng tuần: **ghi feedback** (3) → **chọn 1-2 điều chỉnh** (1) → **chạy + so cycle trước** (2) → **ghi kết quả** (4) → **quyết định tiếp** (5). Chuỗi 3-1-2-4-5 → C.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -6441,6 +6491,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answer from the source:\nA. 2, 4, 5, 1, 3\n\nWorkflow integration should begin with documenting the current process so its ownership and decision points are understood. That enables appropriate allocation of Claude-assisted and human-controlled work, followed by a clear specification of inputs, outputs, and hand-offs. A limited pilot validates the integrated process and gathers feedback before the workflow is revised and rolled out broadly. Anthropic guidance similarly recommends breaking an interaction into tasks, defining success criteria, and evaluating it systematically before production deployment.\n\n#### Learn more\n\n- Customer Support Agent — Claude Platform Docs",
+  "tip": "Tích hợp vào workflow: **ghi hiện trạng** (2) → **chia việc người/Claude** (4) → **rõ input/output/hand-off** (5) → **thí điểm nhỏ** (1) → **cập nhật tài liệu** (3). Chuỗi 2-4-5-1-3 → A.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -6480,6 +6531,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answer from the source:\nD. 5, 4, 1, 3, 2\n\nAn effective unsupported-claim review starts with a complete read-through to spot potentially questionable content, followed by identifying the exact claims, statistics, and citations requiring validation. Those items are then checked against authoritative evidence, documented when unsupported or inconsistent, and used to determine the appropriate remediation or escalation.",
+  "tip": "Soi brief đối thủ: **đọc trọn** (5) → **chỉ ra claim/số liệu cần kiểm** (4) → **đối chiếu nguồn** (1) → **ghi lại chỗ không có căn cứ** (3) → **quyết định** (2). Chuỗi 5-4-1-3-2 → D.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -6519,6 +6571,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answer from the source:\nB. 4, 3, 1, 5, 2\n\nWorkflow optimization begins by mapping the current process, then using performance measurements to identify the bottleneck. A targeted improvement is applied to that constraint, tested in a limited pilot against the established baseline, and only then rolled out broadly with documentation.",
+  "tip": "Tối ưu: **vẽ hiện trạng** (4) → **đo tìm nút thắt** (3) → **sửa đúng chỗ nghẽn** (1) → **thí điểm nhỏ** (5) → **triển khai rộng + ghi lại** (2). Chuỗi 4-3-1-5-2 → B.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -6558,6 +6611,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answer from the source:\nD. 3, 5, 1, 4, 2\n\nA sound assessment begins by establishing who will receive or rely on the output, the consequences of an incorrect result, and whether the resulting action can be reversed (3). This initial impact analysis determines the level of scrutiny required. The assessor should then identify the data involved, especially personal, confidential, regulated, or otherwise sensitive information (5). Once the use case and its information exposure are understood, it can be compared meaningfully against organizational AI policies, legal requirements, and regulatory restrictions (1). The next step is to decide whether the use case should proceed, be modified with safeguards, or be rejected (4). Documentation comes last because it records the completed assessment, decision, supporting evidence, restrictions, and rationale for auditability (2).\n\n> **ℹ️ Step numbering corrected**\n> An earlier version of this question listed the five steps in a different order from the one its answer options refer to, which made the marked sequence document the outcome before deciding it. The steps now follow the source numbering, and the answer is 3, 5, 1, 4, 2. Another source marks 1, 3, 5, 4, 2, which would compare the use case against policy before its audience, impact and data are known.",
+  "tip": "Đánh giá use case: **tác động + hậu quả + đảo ngược được không** (3) → **dữ liệu gì, nhạy cảm không** (5) → **so policy + luật** (1) → **quyết định** (4) → **ghi lại** (2). Chuỗi 3-5-1-4-2 → D.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -6597,6 +6651,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answer from the source:\nB. 4, 3, 1, 2, 5\n\nSource materials must be gathered and labeled before consolidation so each requirement remains traceable. The consolidated material is then submitted to Claude with a structured extraction prompt; the extracted requirements can subsequently be grouped and reviewed for conflicts or ambiguities. Validation against the original sources must occur before documenting the final, traceable requirements set. Anthropic’s citations documentation supports providing documents to Claude and retaining source references for verification.\n\n#### Learn more\n\n- Anthropic Claude Platform Docs: Citations\n\n> **⚠️ Answer keys disagree**\n> Another practice source marks A (4, 1, 3, 2, 5). This course keeps B: requirements can only be grouped and checked for conflicts after Claude has extracted them from the consolidated inputs, so step 3 comes before step 1.\n\n#### Alternative reasoning (supports A)\n\n- Gather and label the sources first, then group related requirements and flag conflicts before submitting the consolidated inputs to Claude, validate the output against the sources, and document the final set.",
+  "tip": "Gom yêu cầu: **gom + gán nhãn nguồn** (4) → **đưa Claude prompt trích xuất** (3) → **nhóm + cờ xung đột** (1) → **đối chiếu nguồn gốc** (2) → **chốt** (5). Chuỗi 4-3-1-2-5 → B.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -6636,6 +6691,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answer from the source:\nA. Define evaluation criteria first, gather vendor data against those criteria, then score and rank.\n\nA defensible vendor evaluation defines the assessment criteria before collecting evidence, then gathers vendor information aligned to those criteria, and finally uses that information to score and rank the vendors.",
+  "tip": "Đánh giá vendor: **tiêu chí TRƯỚC → gom dữ liệu theo tiêu chí → chấm & xếp hạng**. Chỉ A đúng thứ tự; mọi đáp án chấm/xếp hạng trước đều sai.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -6675,6 +6731,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answer from the source:\nC. 1, 5, 3, 4, 2\n\nAssessing the audience and consequences establishes the potential impact, while evaluating accuracy, completeness, and unverified claims establishes the output’s quality risk. Those factors can then be measured against organizational escalation criteria before selecting use, iteration, or escalation; recording the decision and rationale provides traceability. Claude outputs can contain factual errors or unsupported claims, so critical and high-stakes information requires validation.\n\n#### Learn more\n\n- Reduce hallucinations — Claude Platform Docs",
+  "tip": "Escalate? **hậu quả nếu sai** (1) → **rủi ro chất lượng output** (5) → **so ngưỡng escalate của tổ chức** (3) → **chọn dùng/sửa/escalate** (4) → **ghi lại** (2). Chuỗi 1-5-3-4-2 → C.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -6714,6 +6771,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answer from the source:\nD. Write down what good output means, then run a real sample on the default tier, then compare that sample against the definition, then change tier only where it falls short.\n\nCorrect. Define the quality bar, test the default tier on real work, check that sample against the bar, and change tier only where the evidence shows the default falls short or is more than the task needs.\n\n**A.** Choosing on instinct and defining quality a month later means there is no standard to judge the intervening results against, and a month of work has already been committed to an unexamined choice.\n\n**B.** Committing several tiers to the task before any standard exists means the trial is designed without knowing what it is testing for, and it duplicates the work and the allowance draw on every run.\n\n**C.** Comparing results before the task has been run is out of order, and benchmarking against manual work is not the same as agreeing what this task's output has to achieve.\n\n**D.** Correct. Define the quality bar, test the default tier on real work, check that sample against the bar, and change tier only where the evidence shows the default falls short or is more than the task needs.",
+  "tip": "Chọn tier: **viết CHUẨN chất lượng TRƯỚC → chạy mẫu thật trên tier MẶC ĐỊNH → so chuẩn → chỉ đổi tier chỗ thiếu**. Chọn D; mọi đáp án chạy nhiều tier/cảm tính trước đều sai.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -6753,6 +6811,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answer from the source:\nC. Check what the participant consent and company policy allow; remove the names and employers that the summary does not need; run the summary and review it before it is circulated; note what was removed so the result can be interpreted properly.\n\nCorrect. Consent and policy set the boundary for what may be used at all; that boundary determines which identifiers can be stripped before anything is uploaded; the summary is then produced and reviewed within those limits; and recording what was removed lets colleagues read the findings knowing what the data no longer contains.\n\n**A.** Data is edited before anyone has established what participants agreed to, so the amount of personal detail removed is guesswork and may be either too little or more than the analysis can afford.\n\n**B.** The personal data is processed and the output reviewed before either the consent position or the minimisation step, which is the sequence that causes the exposure rather than preventing it.\n\n**C.** Correct. Consent and policy set the boundary for what may be used at all; that boundary determines which identifiers can be stripped before anything is uploaded; the summary is then produced and reviewed within those limits; and recording what was removed lets colleagues read the findings knowing what the data no longer contains.\n\n**D.** The consent check happens first, but the full identifiable transcripts are still put into the tool before the names and employers are removed, so the minimisation step comes too late to protect anyone.",
+  "tip": "Khảo sát có tên/công ty: **check consent + policy TRƯỚC** → **gỡ danh tính không cần** → **chạy + rà trước khi phát hành** → **ghi chú đã gỡ gì**. Chỉ C bắt đầu bằng bước check consent → chọn C.",
   "references": [
    {
     "title": "from ThinhNH39's data",
@@ -6792,6 +6851,7 @@ window.__PC_DECK_LAST__ = [
   "yourAnswer": [],
   "result": "unanswered",
   "explanation": "Correct answer from the source:\nC. Decide what she needs before starting; put the request and the relevant material in the opening message; work through follow-ups that refer back to it; open a new chat for the next unrelated task.\n\nCorrect. Planning before starting, front-loading the material in one well-specified message, then building on it, is what keeps the exchange short; unrelated work starts fresh rather than dragging old context along.\n\n**A.** Everything here is done before she has decided what she needs, so the opening message is assembled blind.\n\n**B.** Opening a chat for the next task before the current one has been started puts the last step first.\n\n**C.** Correct. Planning before starting, front-loading the material in one well-specified message, then building on it, is what keeps the exchange short; unrelated work starts fresh rather than dragging old context along.\n\n**D.** Following up before the request has even been made, and deciding what is needed last, inverts the whole habit.",
+  "tip": "Tiết kiệm quota: **nghĩ trước cần gì → nạp đủ request + tài liệu ngay tin đầu → follow-up trong cùng chat → việc mới thì chat mới**. Chọn C.",
   "references": [
    {
     "title": "from ThinhNH39's data",
