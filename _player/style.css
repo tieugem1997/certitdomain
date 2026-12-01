@@ -233,24 +233,59 @@ button { font-family: inherit; cursor: pointer; }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 900px) {
-  /* Trên điện thoại: câu hỏi nằm trên, bản đồ câu hỏi xuống dưới (khỏi phải cuộn qua lưới số) */
-  .study-layout { display: flex; flex-direction: column; }
+  /* Deck screen: thẻ xếp dọc — tên bộ đề full chiều rộng, nút mode xuống hàng riêng */
+  .deck-screen { padding: 20px 12px; }
+  .deck-header h1 { font-size: 1.4rem; }
+  .deck-header p { margin: 6px 0 16px; font-size: .92rem; }
+  .deck-card { flex-wrap: wrap; padding: 14px; gap: 10px 12px; }
+  .deck-card .emoji { font-size: 1.5rem; }
+  .deck-actions { width: 100%; }
+  .deck-actions .mode-btn { flex: 1; padding: 9px 6px; }
+  .deck-actions .mode-btn.remove { flex: 0 0 auto; }
+
+  /* Study: câu hỏi nằm trên, bản đồ câu hỏi xuống dưới (khỏi phải cuộn qua lưới số) */
+  .study-layout { display: flex; flex-direction: column; padding: 14px; }
   .study-main { order: 1; }
   .study-sidebar { order: 2; position: static; max-height: none; }
   .map-grid { grid-template-columns: repeat(8, 1fr); }
+
+  /* Thanh Trước/Sau cuối trang luôn hiển thị khi cuộn câu hỏi dài */
+  .question-actions {
+    position: sticky; bottom: 0; background: var(--bg);
+    padding: 10px 2px; border-top: 1px solid var(--border); z-index: 5;
+  }
 }
 @media (max-width: 520px) {
-  .study-header { padding: 10px 12px; gap: 8px; }
-  .study-title h1 { font-size: 1rem; }
-  .study-stats { gap: 8px; font-size: .8rem; flex-wrap: wrap; }
-  .study-layout { padding: 12px; gap: 12px; }
-  .question-card { padding: 16px; }
-  .q-text { font-size: 1rem; }
+  .study-header { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; row-gap: 2px; column-gap: 8px; padding: 8px 10px; }
+  .study-title { display: contents; } /* h1 và stats thành 2 hàng riêng của grid */
+  .study-stats { grid-column: 1 / -1; grid-row: 2; }
+  .study-title h1 { font-size: .95rem; min-width: 0; }
+  .study-actions { justify-content: flex-end; }
+  .study-stats { gap: 6px; font-size: .76rem; flex-wrap: wrap; }
+  .study-actions { gap: 6px; }
+  .study-actions .lbl { display: none; } /* ↺ chỉ còn icon, Nộp bài rút gọn */
+  .btn-submit { padding: 6px 10px; font-size: .85rem; }
+  .btn-icon { padding: 6px 10px; }
+  .study-layout { padding: 10px; gap: 10px; }
+  .question-card { padding: 14px; }
+  .q-meta { gap: 6px; margin-bottom: 10px; }
+  .q-no { width: 28px; height: 28px; font-size: .85rem; }
+  .q-type { font-size: .8rem; }
+  .q-flag { padding: 3px 8px; font-size: .78rem; }
+  .q-text { font-size: .97rem; }
+  .options { gap: 8px; margin-top: 12px; }
   .option { padding: 10px 12px; gap: 10px; }
+  .check-bar { margin-top: 14px; }
+  .inline-nav { margin-top: 14px; }
+  .explanation { margin-top: 14px; padding-top: 12px; }
   .btn-nav { padding: 10px 14px; font-size: .9rem; }
   .question-actions { flex-wrap: wrap; row-gap: 8px; }
   .map-grid { grid-template-columns: repeat(6, 1fr); }
   .key-hint { width: 100%; margin-left: 0; }
+}
+@media (max-width: 380px) {
+  .study-title h1 { font-size: .88rem; }
+  .study-stats { font-size: .72rem; }
 }
 
 /* ---------- Chế độ (badge) ---------- */
