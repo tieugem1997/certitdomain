@@ -23,12 +23,12 @@
 | 🚩 Đánh dấu | Gắn cờ câu khó để ôn lại sau |
 | 💾 Lưu tự động | Bài làm dở, kết quả lần thi gần nhất — mở lại vẫn còn |
 | 🌓 Sáng/tối | Nút 🌓 góc trên phải |
-| ⌨️ Phím tắt | `Enter` = câu tiếp theo · `←` `→` = chuyển câu |
+| ⌨️ Phím tắt | `1–9` chọn đáp án (Thi/Thi thử) · `Space` kiểm tra đáp án (Thi thử) · `Enter`/`→` câu tiếp · `←` câu trước |
 | 📂 Import | Nạp bộ đề khác từ file `*-qa.json` (lưu lại trên máy, có nút ✕ để xóa) |
 
 ## Bộ đề có sẵn
 
-Xem danh sách đầy đủ trong `README.md` ở thư mục gốc (13 bộ đề — T-Study + practice-cert).
+Xem danh sách đầy đủ trong `README.md` ở thư mục gốc (15 bộ đề — T-Study + practice-cert).
 
 ## Import bộ đề mới
 

@@ -128,6 +128,17 @@ let state = {
 
 const LS_THEME = 'pcoffline-theme';
 const $ = sel => document.querySelector(sel);
+let lastRenderedNo = null; // để biết khi nào chuyển câu hỏi mới → cuộn lên đầu câu
+
+/** Cuộn thẻ câu hỏi về đầu màn hình nếu đang bị khuất (chuyển câu không bị đứng giữa phần giải thích) */
+function scrollToQuestion() {
+  const card = $('#question-card');
+  if (!card) return;
+  const top = card.getBoundingClientRect().top;
+  if (top < 0 || top > 12) {
+    window.scrollBy({ top: top - 12, behavior: 'auto' });
+  }
+}
 
 /* ---------- Markdown mini → HTML ---------- */
 function esc(s) {
@@ -497,6 +508,7 @@ function renderQuestion() {
     card.innerHTML = '<p style="color:var(--text-soft)">Không có câu hỏi nào trong bộ lọc này.</p>';
     $('#prev-btn').disabled = true; $('#next-btn').disabled = true;
     $('#question-pos').textContent = '';
+    lastRenderedNo = null;
     return;
   }
   const { q } = entry;
@@ -522,8 +534,9 @@ function renderQuestion() {
   }
 
   const reveal = modeKey === 'study' || modeKey === 'review' || checked;
+  const showNums = (modeKey === 'exam' || modeKey === 'mock') && !checked; // hiện số phím tắt 1..N
   html += '<div class="options" id="options">';
-  for (const o of q.options) {
+  q.options.forEach((o, i) => {
     const isSel = myAns.includes(o.key);
     const isCorrect = q.correct.includes(o.key);
     let cls = 'option';
@@ -538,21 +551,23 @@ function renderQuestion() {
     html += '<label class="' + cls + '">' +
       '<input type="' + (q.type === 'multiple' ? 'checkbox' : 'radio') + '" value="' + esc(o.key) + '"' +
       (reveal ? ' disabled' : '') + (isSel ? ' checked' : '') + '>' +
-      '<span class="key">' + esc(o.key) + '</span>' +
+      '<span class="key">' + esc(o.key) + (showNums ? '<small>' + (i + 1) + '</small>' : '') + '</span>' +
       '<span class="body"><span class="txt">' + mdToHtml(o.text) + '</span></span>' +
       '<span class="mark">' + mark + '</span>' +
       '</label>';
-  }
+  });
   html += '</div>';
 
   if (modeKey === 'exam') {
     html += '<div class="check-bar">' +
       '<span class="sel-count" id="sel-count"></span>' +
+      '<span class="key-hint">⌨️ Phím 1–' + q.options.length + ' chọn đáp án · → câu tiếp · ← câu trước</span>' +
       '</div>';
   } else if (modeKey === 'mock' && !checked) {
     html += '<div class="check-bar">' +
       '<button class="primary" id="check-one-btn">✅ Kiểm tra đáp án</button>' +
       '<span class="sel-count" id="sel-count"></span>' +
+      '<span class="key-hint">⌨️ Phím 1–' + q.options.length + ' chọn đáp án · Space kiểm tra · Enter câu tiếp</span>' +
       '</div>';
   } else if (modeKey === 'review' || checked) {
     const tag = myResult === 'correct' ? '<span class="result-tag ok">✔ Chính xác!</span>' :
@@ -560,6 +575,12 @@ function renderQuestion() {
         '<span class="result-tag">— Bỏ trống — Đáp án: ' + q.correct.join(', ') + '</span>';
     html += '<div class="check-bar">' + tag + '</div>';
   }
+
+  // Nút Trước/Sau đặt ngay trên phần giải thích (tiện chuyển câu không cần cuộn)
+  html += '<div class="inline-nav">' +
+    '<button class="btn-nav" id="prev-inline">← Câu trước</button>' +
+    '<button class="btn-nav primary" id="next-inline">Câu tiếp theo →</button>' +
+    '</div>';
 
   if (reveal) {
     if (q.tip) {
@@ -611,9 +632,19 @@ function renderQuestion() {
   });
 
   const f = filteredQuestions();
-  $('#prev-btn').disabled = state.idx <= 0;
-  $('#next-btn').disabled = state.idx >= f.length - 1;
+  const prevDisabled = state.idx <= 0;
+  const nextDisabled = state.idx >= f.length - 1;
+  $('#prev-btn').disabled = prevDisabled;
+  $('#next-btn').disabled = nextDisabled;
+  const pi = $('#prev-inline');
+  const ni = $('#next-inline');
+  if (pi) { pi.disabled = prevDisabled; pi.addEventListener('click', goPrev); }
+  if (ni) { ni.disabled = nextDisabled; ni.addEventListener('click', goNext); }
   $('#question-pos').textContent = (state.idx + 1) + ' / ' + f.length + ' (câu ' + q.no + '/' + state.deck.questions.length + ')';
+  if (lastRenderedNo !== q.no) {
+    lastRenderedNo = q.no;
+    scrollToQuestion();
+  }
 }
 
 function getSelections() {
@@ -710,12 +741,17 @@ $('#retake-btn').addEventListener('click', doRetake);
 $('#result-close-btn').addEventListener('click', () => { $('#result-overlay').hidden = true; });
 
 /* ---------- Điều hướng ---------- */
-$('#back-btn').addEventListener('click', showDeckScreen);
-$('#prev-btn').addEventListener('click', () => { if (state.idx > 0) { state.idx--; renderStudy(); } });
-$('#next-btn').addEventListener('click', () => {
+function goPrev() {
+  if (state.idx > 0) { state.idx--; renderStudy(); }
+}
+function goNext() {
   const f = filteredQuestions();
   if (state.idx < f.length - 1) { state.idx++; renderStudy(); }
-});
+}
+
+$('#back-btn').addEventListener('click', showDeckScreen);
+$('#prev-btn').addEventListener('click', goPrev);
+$('#next-btn').addEventListener('click', goNext);
 $('#filter-tabs').addEventListener('click', e => {
   const btn = e.target.closest('button[data-filter]');
   if (!btn) return;
@@ -742,14 +778,34 @@ $('#reset-btn').addEventListener('click', () => {
 /* ---------- Bàn phím ---------- */
 document.addEventListener('keydown', e => {
   if ($('#study-screen').hidden || !$('#result-overlay').hidden) return;
+  const tag = (e.target.tagName || '').toLowerCase();
+  if (tag === 'input' || tag === 'textarea' || tag === 'select') return;
   if (e.key === 'Enter') {
-    const nb = $('#next-btn');
-    if (!nb.disabled) { state.idx++; renderStudy(); }
+    if (tag === 'button') return; // để nút đang focus tự xử lý, tránh nhảy 2 câu
+    goNext();
     e.preventDefault();
   } else if (e.key === 'ArrowLeft') {
-    $('#prev-btn').click(); e.preventDefault();
+    goPrev(); e.preventDefault();
   } else if (e.key === 'ArrowRight') {
-    $('#next-btn').click(); e.preventDefault();
+    goNext(); e.preventDefault();
+  } else if (e.key === ' ' || e.code === 'Space') {
+    if (tag === 'button') return; // để nút đang focus tự xử lý
+    const btn = $('#check-one-btn'); // thi thử: Space = kiểm tra đáp án
+    if (btn) { btn.click(); e.preventDefault(); }
+  } else if (/^[1-9]$/.test(e.key) && !e.ctrlKey && !e.altKey && !e.metaKey) {
+    // phím số 1..9 chọn nhanh đáp án (chế độ Thi / Thi thử khi câu chưa kiểm tra)
+    const entry = currentQuestion();
+    if (!entry) return;
+    const modeKey = currentModeKey();
+    const checked = modeKey === 'mock' && attempt().results[entry.q.no] !== undefined;
+    if ((modeKey === 'exam' || modeKey === 'mock') && !checked) {
+      const k = parseInt(e.key, 10) - 1;
+      const optionEls = document.querySelectorAll('#options .option');
+      if (k < entry.q.options.length && optionEls.length) {
+        toggleOption(k, optionEls);
+        e.preventDefault();
+      }
+    }
   }
 });
 
